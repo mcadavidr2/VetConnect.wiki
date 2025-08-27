@@ -4,7 +4,7 @@
 
 | Nombre               | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |----------------------|-----------------------------|------------------------|--------------------|
-| Emilton Mena         | This week I corrected errors from previous deliveries, and we completed the prioritization work as a group. We finished defining requirements.                         | I had a problem with the format I used to write some things, but it was an easy mistake to fix.                      |                    |
+| Emilton Mena         | This week I corrected errors from previous deliveries, and we completed the prioritization work as a group. We finished defining requirements.                         | I had a problem with the format I used to write some things, but it was an easy mistake to fix.                      | This week, we began building the project presentation, and in the weekly meeting, we discussed key issues to deliver the most complete work possible.               |
 | Mateo Cadavid        |                             |                        |                    |
 | Juan Salcedo         |                             |                        |                    |
 | Alejandro Sepulveda  |                             |                        |                    |
