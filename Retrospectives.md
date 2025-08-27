@@ -18,9 +18,9 @@ Focus: Planning and documentation for P1-Vet
 * Failure to deliver on time for certain required items.
 
 # Start (improvements)
-*Fix all errors from the first sprint, especially documentation, deliverables, and weeklies.
-*Ensure consistent participation from all members, not just in coding but also in meetings and documentation.
-*Improve communication to avoid misunderstandings about requirements and deadlines.
+* Fix all errors from the first sprint, especially documentation, deliverables, and weeklies.
+* Ensure consistent participation from all members, not just in coding but also in meetings and documentation.
+* Improve communication to avoid misunderstandings about requirements and deadlines.
 
 # Next Week Plan
 * Correct pending documentation and deliverables. 
