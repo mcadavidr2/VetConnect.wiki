@@ -4,7 +4,7 @@
 
 | Nombre               | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |----------------------|-----------------------------|------------------------|--------------------|
-| Emilton Mena         |                             |                        |                    |
+| Emilton Mena         | This week I corrected errors from previous deliveries, and we completed the prioritization work as a group. We finished defining requirements.                         |                        |                    |
 | Mateo Cadavid        |                             |                        |                    |
 | Juan Salcedo         |                             |                        |                    |
 | Alejandro Sepulveda  |                             |                        |                    |
