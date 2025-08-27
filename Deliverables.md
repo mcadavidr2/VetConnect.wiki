@@ -1,16 +1,3 @@
-EAFIT University
-Systems Engineering
-Integrative Project 1
----
-Deliverable 1: Project Definition and Software Requirements Specification
-
-
-Project Title: VetConnect
-Version: 1.0
-Authors: Mateo Cadavid, Emilton Mena, Alejandro Sepúlveda Posada, Juan Andrés Salcedo
-Date: August 24, 2025
-
----
 
 # Deliverable 1 – VetConnect
 
