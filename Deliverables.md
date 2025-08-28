@@ -110,7 +110,7 @@ VetConnect is an independent cloud-based web application that connects pet owner
 | PR04  | THE SYSTEM SHALL ENSURE that 90% of server responses occur within 1 second.                         |
 | PR05  | THE SYSTEM SHALL MAINTAIN real-time chat latency below 300 ms under normal network conditions.       |
 
-# 3.4 Constraints
+##### 3.4 Constraints
 
 * Must comply with telemedicine and data protection laws.
 
@@ -122,8 +122,6 @@ VetConnect is an independent cloud-based web application that connects pet owner
 
 
 # 4. Top 12 Functional Requirements (Rapid-Fire Format)
-
-### Top 12 Functional Requirements (Rapid-Fire Format)
 
 **Must haves (M):**
 1. Secure login and authentication  
