@@ -34,7 +34,6 @@
 | FR20    ||     |
 
 # 4. Requirements Specification (Using template)
-# 3. Requirements Prioritisation (MoSCoW)
 |    ID   | Requirements |    Priority|
 |-----------|-----------|-----------|
 | FR1   | Log in   | S   |
