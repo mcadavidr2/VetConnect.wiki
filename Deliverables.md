@@ -150,5 +150,5 @@ VetConnect is an independent cloud-based web application that connects pet owner
 
 * Repository: [GitHub Repo Link](https://github.com/mcadavidr2/VetConnect)
 
-* Retrospective: [Retrospective](https://github.com/mcadavidr2/VetConnect/wiki/Deliverables)
+* Retrospective: [Retrospective](https://github.com/mcadavidr2/VetConnect/wiki/Retrospectives)
 
