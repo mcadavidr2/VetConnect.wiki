@@ -63,13 +63,13 @@
 
 
 
-## Weekly 6 - 27 Jul 2025
+# Weekly 6 – 27 Jul 2025
 
-| Nombre               | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
-|----------------------|-----------------------------|------------------------|--------------------|
-| Emilton Mena         | Apart from the implementation of planning, we caught up together on what we had delayed and now we can continue the plan class by class and make the team move forward successfully.| We had internal problems with wanting to change the project, but in a meeting with the teacher we decided to make ourselves more comfortable and thus move the project forward. | Let's start coding each one in its requirements and get the requirements for this sprint working.|
-| Mateo Cadavid        |                             | I had a bit of a problem finding certain resources, but after the meeting I had more clarity.| Let's start coding each one in its requirements and get the requirements for this sprint working.|
-| Juan Salcedo         |                             |  We try to leave and improve as a group | Let's start coding each one in its requirements and get the requirements for this sprint working.|
-| Alejandro Sepulveda  |                             | I had a different thought based on the delivery but in the meeting with the teacher I was able to solve it. | Let's start coding each one in its requirements and get the requirements for this sprint working.|
+| **Name**              | **1. Work completed last week**                                                                 | **2. Issues / blockers?**                                                                 | **3. Plan this week**                                                                 |
+|------------------------|-------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| **Emilton Mena**       | Apart from implementing planning, we caught up on what had been delayed, so now we can continue the plan step by step and keep the team moving forward. | We had internal discussions about changing the project, but after meeting with the teacher, we agreed on a clearer approach to move forward. | Let’s start coding each requirement and make sure all sprint requirements are addressed. |
+| **Mateo Cadavid**      | Focused on reviewing the structure and helped resolve pending corrections from earlier weeks.   | I had some difficulty finding resources, but after the meeting I gained more clarity.       | Let’s start coding each requirement and get the sprint requirements completed.         |
+| **Juan Salcedo**       | Supported documentation updates and participated in aligning the requirements with the team.    | We tried to leave aside doubts and improve collaboration as a group.                        | Let’s start coding each requirement and make progress on sprint deliverables.          |
+| **Alejandro Sepulveda**| Worked on refining the delivery structure and validating some requirements with the teacher.     | I initially had a different approach, but after the meeting with the teacher I was able to adjust. | Let’s start coding each requirement and ensure alignment across the sprint tasks.      |
 
 
