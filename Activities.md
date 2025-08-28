@@ -57,3 +57,6 @@
 | FR19    |BEFORE an upcoming appointment, THE SYSTEM SHOULD notify the user with a reminder.|   S  |
 | FR20    |IN CASE online payments are enabled, THE SYSTEM COULD let the user pay for services through a secure payment gateway.|   S  |
 | FR21    |THE SYSTEM WON’T support multiple languages in the current version. | W |
+
+#5 Diagrama De Despliegue
+
