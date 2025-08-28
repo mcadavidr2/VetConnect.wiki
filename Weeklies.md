@@ -36,14 +36,15 @@
 | **Alejandro Sepulveda**| I helped refine the structure and checked consistency in past work.                             | Blocked at times due to overlapping tasks and external commitments.        | This week, I will focus on completing the structural review and help close remaining corrections. |
 
 
-## Weekly 4 - 13 Aug 2025
+# Weekly 4 – 13 Aug 2025
 
-| Nombre               | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
-|----------------------|-----------------------------|------------------------|--------------------|
-| Emilton Mena         |                             |                        |                    |
-| Mateo Cadavid        |                             |                        |                    |
-| Juan Salcedo         |                             |                        |                    |
-| Alejandro Sepulveda  |                             |                        |                    |
+| **Name**              | **1. Work completed last week**                                                           | **2. Issues / blockers?**                                           | **3. Plan this week**                                                                 |
+|------------------------|-------------------------------------------------------------------------------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| **Emilton Mena**       | Worked on refining the project structure and reviewed corrections from the previous week. | Faced some time constraints due to overlapping tasks.                | Focus on completing the pending corrections and preparing content for the next review. |
+| **Mateo Cadavid**      | Advanced with coding tasks and supported team members in debugging errors.                | Encountered minor delays with testing due to configuration issues.   | Continue coding and ensure proper test coverage for new modules.                      |
+| **Juan Salcedo**       | Completed updates on documentation and assisted in error-checking for requirements.       | Documentation took longer than expected to align with new changes.   | Work on updating the final draft of documentation and review pending feedback.        |
+| **Alejandro Sepulveda**| Contributed to reviewing project consistency and polished the structure of key sections.  | Some difficulty balancing workload with external assignments.        | Finalize the structural review and collaborate on preparing the next project milestone.|
+
 
 
 # Weekly 3 – 13 Aug 2025
