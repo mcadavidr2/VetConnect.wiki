@@ -17,7 +17,7 @@
 
 | Nombre               | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |----------------------|-----------------------------|------------------------|--------------------|
-| Emilton Mena         |                             |                        |                    |
+| Emilton Mena         |  Last week, we were correcting errors from week 2 and started programming. There weren't many issues during this process. | No, we didn't face any major problems. Everything was handled without any significant issues..| This week, we are continuing with the project development and working on fine-tuning some details.|
 | Mateo Cadavid        |                             |                        |                    |
 | Juan Salcedo         |                             |                        |                    |
 | Alejandro Sepulveda  |                             |                        |                    |
