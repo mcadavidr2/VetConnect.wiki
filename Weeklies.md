@@ -55,6 +55,8 @@
 | **Mateo Cadavid**      | Completed coding of assigned features and resolved several bugs found during testing.           | Minor blockers with environment setup, resolved with team support.   | Move on to integrating the coded features and collaborate in system testing.          |
 | **Juan Salcedo**       | Updated project documentation and aligned requirements with recent changes.                     | Faced delays due to clarifications needed from other team members.   | Work on polishing the documentation and assist in testing and error tracking.         |
 | **Alejandro Sepulveda**| Helped in reviewing code consistency and validated the structure of new modules.                | Workload was slightly heavy with parallel tasks.                     | Focus on quality checks and support the team in completing the next project milestone.|
+
+
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/48ef4738-b45f-448d-aada-61f522c56876" />
 
 
