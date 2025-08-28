@@ -48,12 +48,19 @@
 
 ## Weekly 5  - 20 Aug 2025
 
-| Nombre               | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
-|----------------------|-----------------------------|------------------------|--------------------|
-| Emilton Mena         |                             |                        |                    |
-| Mateo Cadavid        |                             |                        |                    |
-| Juan Salcedo         |                             |                        |                    |
-| Alejandro Sepulveda  |                             |                        |                    |
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Name | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week
+-- | -- | -- | --
+Emilton Mena | Last week, I focused on reviewing the structure and addressing errors from previous weeks. | We were a bit busy since it was midterm and submission week in all subjects. | This week, I will continue working on the structure and finalize the correction of past issues.
+Mateo Cadavid | I worked on improving the project’s structure and began correcting pending errors. | Faced some blockages due to multiple commitments and limited availability. | This week, I will keep refining the structure and support in completing the pending corrections.
+Juan Salcedo | I completed tasks related to documentation and made progress on project corrections. | The week was tight because of exams and assignment submissions. | This week, I plan to advance with documentation updates and assist in error corrections.
+Alejandro Sepulveda | I helped refine the structure and checked consistency in past work. | Blocked at times due to overlapping tasks and external commitments. | This week, I will focus on completing the structural review and help close remaining corrections.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 
 
