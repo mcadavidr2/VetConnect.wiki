@@ -58,5 +58,6 @@
 | FR20    |IN CASE online payments are enabled, THE SYSTEM COULD let the user pay for services through a secure payment gateway.|   S  |
 | FR21    |THE SYSTEM WON’T support multiple languages in the current version. | W |
 
-#5 Diagrama De Despliegue
+# 5 Diagrama De Despliegue
 
+<img width="4260" height="1992" alt="modelo de despiegle" src="https://github.com/user-attachments/assets/780c99d0-b846-415c-880f-27c4e37c8bb1" />
