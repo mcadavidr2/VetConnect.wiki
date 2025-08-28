@@ -67,9 +67,9 @@
 
 | Nombre               | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |----------------------|-----------------------------|------------------------|--------------------|
-| Emilton Mena         |                             |                        |                    |
-| Mateo Cadavid        |                             |                        |                    |
-| Juan Salcedo         |                             |                        |                    |
-| Alejandro Sepulveda  |                             |                        |                    |
+| Emilton Mena         | Apart from the implementation of planning, we caught up together on what we had delayed and now we can continue the plan class by class and make the team move forward successfully.| We had internal problems with wanting to change the project, but in a meeting with the teacher we decided to make ourselves more comfortable and thus move the project forward. | Let's start coding each one in its requirements and get the requirements for this sprint working.|
+| Mateo Cadavid        |                             | I had a bit of a problem finding certain resources, but after the meeting I had more clarity.| Let's start coding each one in its requirements and get the requirements for this sprint working.|
+| Juan Salcedo         |                             |  We try to leave and improve as a group | Let's start coding each one in its requirements and get the requirements for this sprint working.|
+| Alejandro Sepulveda  |                             | I had a different thought based on the delivery but in the meeting with the teacher I was able to solve it. | Let's start coding each one in its requirements and get the requirements for this sprint working.|
 
 
