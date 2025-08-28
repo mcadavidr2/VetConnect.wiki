@@ -18,9 +18,9 @@
 | Nombre               | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |----------------------|-----------------------------|------------------------|--------------------|
 | Emilton Mena         |  Last week, we were correcting errors from week 2 and started programming. There weren't many issues during this process. | No, we didn't face any major problems. Everything was handled without any significant issues..| This week, we are continuing with the project development and working on fine-tuning some details.|
-| Mateo Cadavid        |                             |                        |                    |
+| Mateo Cadavid        |  Fixed week 2 errors and began programming.| None, everything ran smoothly. |  Move forward with project development and fine-tune details.|
 | Juan Salcedo         |                             |                        |                    |
-| Alejandro Sepulveda  |                             |                        |                    |
+| Alejandro Sepulveda  |  We successfully corrected errors from the previous week and officially started programming. The process was efficient, with no major setbacks.  |  No relevant blockers emerged; the workflow was steady and well-managed.   | Continue building on the development progress while working as a team to refine and polish the finer aspects of the project. |
 
 <img width="572" height="422" alt="image" src="https://github.com/user-attachments/assets/9cd95c55-2d5d-4ce4-acec-24930efe9970" />
 
