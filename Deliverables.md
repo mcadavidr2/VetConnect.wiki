@@ -134,12 +134,14 @@ VetConnect is an independent cloud-based web application that connects pet owner
 6. Keep system functional under high demand  
 
 **Should (S):**
+
 7. Choose treatment location (home or clinic)  
 8. Select preferred veterinarian  
 9. User profile management  
 10. Notifications and reminders for appointments  
 
 **Could (C):**
+
 11. AI-powered pre-diagnosis suggestions  
 12. Home delivery of prescribed medicine  
 
