@@ -47,14 +47,15 @@
 
 
 
-# Weekly 3 – 13 Aug 2025
+# Weekly 5 – 20 Aug 2025
 
-| **Name**              | **1. Work completed last week**                                                                 | **2. Issues / blockers?**                                                 | **3. Plan this week**                                                                 |
-|------------------------|-------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
-| **Emilton Mena**       | Last week, I focused on reviewing the structure and addressing errors from previous weeks.      | We were a bit busy since it was midterm and submission week in all subjects. | This week, I will continue working on the structure and finalize the correction of past issues. |
-| **Mateo Cadavid**      | I worked on improving the project’s structure and began correcting pending errors.              | Faced some blockages due to multiple commitments and limited availability. | This week, I will keep refining the structure and support in completing the pending corrections. |
-| **Juan Salcedo**       | I completed tasks related to documentation and made progress on project corrections.            | The week was tight because of exams and assignment submissions.            | This week, I plan to advance with documentation updates and assist in error corrections. |
-| **Alejandro Sepulveda**| I helped refine the structure and checked consistency in past work.                             | Blocked at times due to overlapping tasks and external commitments.        | This week, I will focus on completing the structural review and help close remaining corrections. |
+| **Name**              | **1. Work completed last week**                                                                 | **2. Issues / blockers?**                                           | **3. Plan this week**                                                                 |
+|------------------------|-------------------------------------------------------------------------------------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| **Emilton Mena**       | Finalized the corrections from past weeks and advanced with the main project development tasks. | Faced some challenges managing time across different activities.     | Continue with project implementation and prepare a draft for the next team review.    |
+| **Mateo Cadavid**      | Completed coding of assigned features and resolved several bugs found during testing.           | Minor blockers with environment setup, resolved with team support.   | Move on to integrating the coded features and collaborate in system testing.          |
+| **Juan Salcedo**       | Updated project documentation and aligned requirements with recent changes.                     | Faced delays due to clarifications needed from other team members.   | Work on polishing the documentation and assist in testing and error tracking.         |
+| **Alejandro Sepulveda**| Helped in reviewing code consistency and validated the structure of new modules.                | Workload was slightly heavy with parallel tasks.                     | Focus on quality checks and support the team in completing the next project milestone.|
+
 
 
 
