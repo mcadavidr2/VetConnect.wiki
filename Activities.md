@@ -28,11 +28,11 @@
 | FR14    |Practical|  Could  |
 | FR15    |Access to all people|   Could  |
 | FR16    |Functional|   Must   |
-| FR17    ||     |
-| FR18    ||     |
-| FR19    ||     |
-| FR20    ||     |
-
+| FR17    |User profile management|   Should  |
+| FR18    |Appointment and consultation history|  Must   |
+| FR19    |Notifications and reminders|   Shouls  |
+| FR20    |Online payment|  Couls   |
+| FR21    |Compatibilidad multilingüe| Wont |
 # 4. Requirements Specification (Using template)
 |    ID   | Requirements |    Priority|
 |-----------|-----------|-----------|
