@@ -40,14 +40,14 @@
 # 4. Requirements Specification (Using template)
 |    ID   | Requirements |    Priority|
 |-----------|-----------|-----------|
-| FR1   | THE VetConnect system SHALL PROVIDE the client WITH THE ABILITY TO log in USING valid credentials WITHIN 5 seconds.   | Must   |
-| FR2    | IF the client enters incorrect credentials during login THEN THE VetConnect system SHALL DISPLAY an authentication error message WITHIN 2 seconds.   |   Must  |
-| FR3    | THE VetConnect system SHALL PROVIDE the client WITH THE ABILITY TO log out of their session AT ANY TIME.   |   Must  |
+| FR1   | THE THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO log in USING valid credentials WITHIN 5 seconds.   | Must   |
+| FR2    | IF the client enters incorrect credentials during login THEN THE SYSTEM SHALL DISPLAY an authentication error message WITHIN 2 seconds.   |   Must  |
+| FR3    | THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO log out of their session AT ANY TIME.   |   Must  |
 | FR4    |THE SYSTEM SHALL DISPLAY a basic sign-up page TO a new user.|   Must  |
 | FR5    |AFTER a new user submits a valid sign-up form THEN THE SYSTEM SHALL CREATE a new user account.|  Must   |
 | FR6    |THE SYSTEM SHALL PROVIDE an authenticated user WITH THE ABILITY TO edit their user profile.|   Must  |
-| FR7    |THE VetConnect system SHALL PROVIDE the veterinarian WITH THE ABILITY TO edit their professional profile AT ANY TIME.|   Must  |
-| FR8    | THE VetApp System SHOULD PROVIDE the client WITH THE ABILITY TO mark a veterinarian as a favourite for quick access.|   Should  |
+| FR7    |THE SYSTEM SHALL PROVIDE the veterinarian WITH THE ABILITY TO edit their professional profile AT ANY TIME.|   Must  |
+| FR8    | THE SYSTEM SHOULD PROVIDE the client WITH THE ABILITY TO mark a veterinarian as a favourite for quick access.|   Should  |
 | FR9    |THE SYSTEM COULD DISPLAY information about the app developers.|   Could  |
 | FR10    |THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by name.|   Must  |
 | FR11    |THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by specialization.|   Must  |
@@ -61,9 +61,9 @@
 | FR19    |THE SYSTEM SHALL PROVIDE a client and a veterinarian WITH THE ABILITY TO communicate VIA an integrated chat AFTER a service has been requested and accepted.|   Must  |
 | FR20    |AFTER a completed service THEN THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO rate the veterinarian.|   Should  |
 |FR21|AS SOON AS the client presses the emergency button THE VetConnect system SHALL PROVIDE the veterinarian WITH THE ABILITY TO accept or decline the emergency request WITHIN 10 seconds. | Must |
-|FR22|AFTER the client triggers the emergency button THE VetConnect system SHALL BE ABLE TO SEND a notification of the emergency TOWARDS the selected veterinarian or all nearby veterinarians WITHIN 5 seconds.  | Must |
-|FR23| IN CASE the “Favorite” feature IS INCLUDED THE VetConnect system SHOULD DISPLAY the client’s favorite veterinarian ON the main page WITHIN 2 seconds. | Should |
-|FR24| THE VetConnect system SHALL PROVIDE the veterinarian WITH THE ABILITY TO enable or disable the emergency service FROM their profile settings AT ANY TIME, IF AND ONLY IF they are authenticated. | Must |
+|FR22|AFTER the client triggers the emergency button THE SYSTEM SHALL BE ABLE TO SEND a notification of the emergency TOWARDS the selected veterinarian or all nearby veterinarians WITHIN 5 seconds.  | Must |
+|FR23| IN CASE the “Favorite” feature IS INCLUDED THE SYSTEM SHOULD DISPLAY the client’s favorite veterinarian ON the main page WITHIN 2 seconds. | Should |
+|FR24| THE SYSTEM SHALL PROVIDE the veterinarian WITH THE ABILITY TO enable or disable the emergency service FROM their profile settings AT ANY TIME, IF AND ONLY IF they are authenticated. | Must |
 
 # 5 Diagrama De Despliegue
 
