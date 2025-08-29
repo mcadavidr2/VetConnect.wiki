@@ -60,4 +60,6 @@
 
 # 5 Diagrama De Despliegue
 
-<img width="4260" height="1992" alt="modelo de despiegle" src="https://github.com/user-attachments/assets/780c99d0-b846-415c-880f-27c4e37c8bb1" />
+<img width="1600" height="748" alt="image" src="https://github.com/user-attachments/assets/c9a621cc-599a-48b3-b40b-e094d437ed0c" />
+
+# 6 Diagrama Provisional de Componentes
