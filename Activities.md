@@ -63,3 +63,6 @@
 <img width="1600" height="748" alt="image" src="https://github.com/user-attachments/assets/c9a621cc-599a-48b3-b40b-e094d437ed0c" />
 
 # 6 Diagrama Provisional de Componentes
+
+<img width="1377" height="648" alt="image" src="https://github.com/user-attachments/assets/5af3f3df-a0c6-476d-ad44-132904e708a9" />
+
