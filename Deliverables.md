@@ -70,24 +70,32 @@ VetConnect is an independent cloud-based web application that connects pet owner
 
 ## 3.1 Functional Requirements (MoSCoW)
 
-| ID   | Requirement (formal wording)                                                                 | Priority |
-|------|----------------------------------------------------------------------------------------------|----------|
-| FR01 | THE SYSTEM SHALL PROVIDE the user WITH THE ABILITY TO request a veterinary service.          | Must     |
-| FR02 | THE SYSTEM SHALL PROVIDE the user WITH THE ABILITY TO chat with a veterinarian in real time. | Must     |
-| FR03 | THE SYSTEM SHALL DISPLAY veterinarians available in the user's area.                         | Must     |
-| FR04 | THE SYSTEM SHALL maintain a database of veterinarians and past consultations.                | Must     |
-| FR05 | THE SYSTEM SHALL remain functional even under high user demand.                              | Must     |
-| FR06 | THE SYSTEM SHOULD PROVIDE secure login for users.                                            | Should   |
-| FR07 | THE SYSTEM SHOULD PROVIDE the user WITH THE ABILITY TO choose treatment location (home/clinic). | Should   |
-| FR08 | THE SYSTEM SHOULD PROVIDE the user WITH THE ABILITY TO select a preferred veterinarian.      | Should   |
-| FR09 | THE SYSTEM COULD PROVIDE the user WITH THE ABILITY TO browse services without registration.  | Could    |
-| FR10 | THE SYSTEM COULD PROVIDE home delivery of prescribed medicine.                               | Could    |
-| FR11 | THE SYSTEM COULD INTEGRATE AI to suggest pre-diagnosis.                                      | Could    |
-| FR12 | THE SYSTEM SHOULD PROVIDE profile management (edit user data).                               | Should   |
-| FR13 | THE SYSTEM SHALL STORE and DISPLAY a user’s appointment and consultation history.            | Must     |
-| FR14 | THE SYSTEM SHOULD SEND notifications and reminders for upcoming consultations.               | Should   |
-| FR15 | THE SYSTEM COULD SUPPORT online payment gateways.                                            | Could    |
-| FR16 | THE SYSTEM COULD SUPPORT multilingual compatibility.                                         | Won’t    |
+|    ID   | Requirements |    Priority|
+|-----------|-----------|-----------|
+| FR1   | THE THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO log in USING valid credentials WITHIN 5 seconds.   | Must   |
+| FR2    | IF the client enters incorrect credentials during login THEN THE SYSTEM SHALL DISPLAY an authentication error message WITHIN 2 seconds.   |   Must  |
+| FR3    | THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO log out of their session AT ANY TIME.   |   Must  |
+| FR4    |THE SYSTEM SHALL DISPLAY a basic sign-up page TO a new user.|   Must  |
+| FR5    |AFTER a new user submits a valid sign-up form THEN THE SYSTEM SHALL CREATE a new user account.|  Must   |
+| FR6    |THE SYSTEM SHALL PROVIDE an authenticated user WITH THE ABILITY TO edit their user profile.|   Must  |
+| FR7    |THE SYSTEM SHALL PROVIDE the veterinarian WITH THE ABILITY TO edit their professional profile AT ANY TIME.|   Must  |
+| FR8    | THE SYSTEM SHOULD PROVIDE the client WITH THE ABILITY TO mark a veterinarian as a favourite for quick access.|   Should  |
+| FR9    |THE SYSTEM COULD DISPLAY information about the app developers.|   Could  |
+| FR10    |THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by name.|   Must  |
+| FR11    |THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by specialization.|   Must  |
+| FR12    |THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by years of experience.|   Should  |
+| FR13    |THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by location.|   Must  |
+| FR14    |WHILE a client views the map THE SYSTEM SHALL DISPLAY veterinarians near the client's current location.|  Must  |
+| FR15    |WHILE a client views a veterinarian's profile THE SYSTEM SHALL DISPLAY the professional information of the veterinarian.|   Must  |
+| FR16    |AFTER a client presses the emergency button in main page THEN THE SYSTEM SHALL SEND an emergency alert TO all veterinarians near the client.|Must |
+| FR17    |AFTER a client presses the emergency button on a specific veterinarian's profile THEN THE SYSTEM SHALL SEND an emergency alert TO that specific veterinarian.|  Must   |
+| FR18    |THE SYSTEM SHALL PROVIDE a client WITH THE ABILITY TO request a veterinarian service.|  Must   |
+| FR19    |THE SYSTEM SHALL PROVIDE a client and a veterinarian WITH THE ABILITY TO communicate VIA an integrated chat AFTER a service has been requested and accepted.|   Must  |
+| FR20    |AFTER a completed service THEN THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO rate the veterinarian.|   Should  |
+|FR21|AS SOON AS the client presses the emergency button THE VetConnect system SHALL PROVIDE the veterinarian WITH THE ABILITY TO accept or decline the emergency request WITHIN 10 seconds. | Must |
+|FR22|AFTER the client triggers the emergency button THE SYSTEM SHALL BE ABLE TO SEND a notification of the emergency TOWARDS the selected veterinarian or all nearby veterinarians WITHIN 5 seconds.  | Must |
+|FR23| IN CASE the “Favorite” feature IS INCLUDED THE SYSTEM SHOULD DISPLAY the client’s favorite veterinarian ON the main page WITHIN 2 seconds. | Should |
+|FR24| THE SYSTEM SHALL PROVIDE the veterinarian WITH THE ABILITY TO enable or disable the emergency service FROM their profile settings AT ANY TIME, IF AND ONLY IF they are authenticated. | Must |
 
 ### 3.2 Usability Requirements
 
