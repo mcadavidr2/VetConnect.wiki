@@ -12,27 +12,27 @@
 # 3. Requirements Prioritisation (MoSCoW)
 |    ID   |   Functionality / Characteristic |    Priority|
 |-----------|-----------|-----------|
-| FR1   | Log in   | Should   |
-| FR2    | Option to choose where you want to be treated   |   Should  |
-| FR3    | Medicina delivery    |   Could  |
-| FR4    |AI integration for pre-diagnostics|   Could  |
-| FR5    |That the service be requested|  Must   |
-| FR6    |That they can browse without registration|   Could  |
-| FR7    |Display of veterinarians in the area|   Must   |
-| FR8    |Chat with the vet|   Must   |
-| FR9    |Choose the verinarian you want|   Should  |
-| FR10    |That runs on most devices|   Could  |
-| FR11    |Intuitive design|   Could  |
-| FR12    |Database|   Must   |
-| FR13    |Pretty|   Could  |
-| FR14    |Practical|  Could  |
-| FR15    |Access to all people|   Could  |
-| FR16    |Functional|   Must   |
-| FR17    |User profile management|   Should  |
-| FR18    |Appointment and consultation history|  Must   |
-| FR19    |Notifications and reminders|   Shouls  |
-| FR20    |Online payment|  Couls   |
-| FR21    |Compatibilidad multilingüe| Wont |
+| FR1     | Log in   | Must |
+| FR2     | Authentication error  |   Must |
+| FR3     |Logout |   Must |
+| FR4     |Basic sign-up page|   Must |
+| FR5     |Sign-up|  Must |
+| FR6     |Edit user profile|   Must |
+| FR7     |Edit veterinarian profile|   Must |
+| FR8     |Mark veterinarian as favourite|   Should |
+| FR9     |Information about developers|   Could |
+| FR10    |Search by name|   Must |
+| FR11    |Search by specialization|   Must |
+| FR12    |Search by years of experience| Should |
+| FR13    |Search by location |   Must   |
+| FR14    |Map with nearby veterinarians|  Must |
+| FR15    |Professional information|   Must |
+| FR16    |Emergency button – nearby veterinarians|   Must   |
+| FR17    |Emergency button – specific veterinarian|   Must |
+| FR18    |Request a service|  Must   |
+| FR19    |Integrated chat|   Must |
+| FR20    |Rate a veterinarian|  Should|
+
 # 4. Requirements Specification (Using template)
 |    ID   | Requirements |    Priority|
 |-----------|-----------|-----------|
