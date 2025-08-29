@@ -36,27 +36,27 @@
 # 4. Requirements Specification (Using template)
 |    ID   | Requirements |    Priority|
 |-----------|-----------|-----------|
-| FR1   | IF the user enters valid credentials, THE SYSTEM SHOULD let the user log in.   | S   |
-| FR2    | WHILE requesting a veterinary service, THE SYSTEM SHOULD let the user select the treatment location (home or clinic).   |   S  |
-| FR3    | AFTER a consultation is completed, THE SYSTEM COULD deliver prescribed medicines to the user’s home address.    |   C  |
-| FR4    |IN CASE AI support is included, THE SYSTEM COULD provide the user with pre-diagnostic suggestions based on entered symptoms.|   C  |
-| FR5    |THE SYSTEM SHALL let the user request a veterinary service at any time.|  M   |
-| FR6    |THE SYSTEM COULD let the user browse general information about veterinarians and services without registration.|   C  |
-| FR7    |WHILE the user searches for nearby professionals, THE SYSTEM SHALL display veterinarians available in the user’s area.|   M  |
-| FR8    |WHILE a consultation is active, THE SYSTEM SHALL let the user chat with the veterinarian in real time.|   M  |
-| FR9    |WHILE requesting a service, THE SYSTEM SHOULD let the user choose a preferred veterinarian from the list.|   S  |
-| FR10    |THE SYSTEM COULD be able to operate on most modern devices, including smartphones, tablets, and computers.|   C  |
-| FR11    |THE SYSTEM COULD provide an interface that is intuitive and easy to use, even for users with limited technical knowledge.|   C  |
-| FR12    |THE SYSTEM SHALL store and manage a database of veterinarians, users, pets, and past consultations.|   M  |
-| FR13    |THE SYSTEM COULD provide a visually appealing design to enhance the user experience.|   C  |
-| FR14    |THE SYSTEM COULD ensure a practical and efficient workflow so that users can complete actions with minimal steps.|  C  |
-| FR15    |THE SYSTEM COULD be accessible to all users regardless of location, age, or device type.|   C  |
-| FR16    |THE SYSTEM SHALL remain functional and responsive even under high user demand.|   M  |
-| FR17    |IF logged in, THE SYSTEM SHOULD let the user create, update, and delete their personal information and their pet’s information.|  S   |
-| FR18    |AFTER a veterinary consultation, THE SYSTEM SHALL update the user’s history with the new appointment record.|  M   |
-| FR19    |BEFORE an upcoming appointment, THE SYSTEM SHOULD notify the user with a reminder.|   S  |
-| FR20    |IN CASE online payments are enabled, THE SYSTEM COULD let the user pay for services through a secure payment gateway.|   S  |
-| FR21    |THE SYSTEM WON’T support multiple languages in the current version. | W |
+| FR1   | THE VetConnect system SHALL PROVIDE the client WITH THE ABILITY TO log in USING valid credentials WITHIN 5 seconds.   | S   |
+| FR2    | IF the client enters incorrect credentials during login THEN THE VetConnect system SHALL DISPLAY an authentication error message WITHIN 2 seconds.   |   S  |
+| FR3    | THE VetConnect system SHALL PROVIDE the client WITH THE ABILITY TO log out of their session AT ANY TIME.   |   C  |
+| FR4    |THE SYSTEM SHALL DISPLAY a basic sign-up page TO a new user.|   C  |
+| FR5    |AFTER a new user submits a valid sign-up form THEN THE SYSTEM SHALL CREATE a new user account.|  M   |
+| FR6    |THE SYSTEM SHALL PROVIDE an authenticated user WITH THE ABILITY TO edit their user profile.|   C  |
+| FR7    |THE VetConnect system SHALL PROVIDE the veterinarian WITH THE ABILITY TO edit their professional profile AT ANY TIME.|   M  |
+| FR8    | THE VetApp System SHOULD PROVIDE the client WITH THE ABILITY TO mark a veterinarian as a favourite for quick access.|   M  |
+| FR9    |THE SYSTEM COULD DISPLAY information about the app developers.|   S  |
+| FR10    |THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by name.|   C  |
+| FR11    |THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by specialization.|   C  |
+| FR12    |THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by years of experience.|   M  |
+| FR13    |THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by location.|   C  |
+| FR14    |WHILE a client views the map THE SYSTEM SHALL DISPLAY veterinarians near the client's current location.|  C  |
+| FR15    |WHILE a client views a veterinarian's profile THE SYSTEM SHALL DISPLAY the professional information of the veterinarian.|   C  |
+| FR16    |AFTER a client presses the emergency button in main page THEN THE SYSTEM SHALL SEND an emergency alert TO all veterinarians near the client.|   M  |
+| FR17    |AFTER a client presses the emergency button on a specific veterinarian's profile THEN THE SYSTEM SHALL SEND an emergency alert TO that specific veterinarian.|  S   |
+| FR18    |THE SYSTEM SHALL PROVIDE a client WITH THE ABILITY TO request a veterinarian service.|  M   |
+| FR19    |THE SYSTEM SHALL PROVIDE a client and a veterinarian WITH THE ABILITY TO communicate VIA an integrated chat AFTER a service has been requested and accepted.|   S  |
+| FR20    |AFTER a completed service THEN THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO rate the veterinarian.|   S  |
+| FR21    || W |
 
 # 5 Diagrama De Despliegue
 
