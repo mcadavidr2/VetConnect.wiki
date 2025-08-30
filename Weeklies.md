@@ -73,3 +73,17 @@
 | **Alejandro Sepulveda**| Worked on refining the delivery structure and validating some requirements with the teacher.     | I initially had a different approach, but after the meeting with the teacher I was able to adjust. | Let’s start coding each requirement and ensure alignment across the sprint tasks.      |
 
 
+# Weekly 7 – 06 Jul 2025
+
+<img width="277" height="576" alt="image" src="https://github.com/user-attachments/assets/cd9a9619-7500-4ec1-89cf-93e03dccb91a" />
+
+
+| **Name**              | **1. Work completed last week**                                                                 | **2. Issues / blockers?**                                                                 | **3. Plan this week**                                                                 |
+|------------------------|-------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| **Emilton Mena**       | Apart from implementing planning, we caught up on what had been delayed, so now we can continue the plan step by step and keep the team moving forward. | We had internal discussions about changing the project, but after meeting with the teacher, we agreed on a clearer approach to move forward. | Let’s start coding each requirement and make sure all sprint requirements are addressed. |
+| **Mateo Cadavid**      | Focused on reviewing the structure and helped resolve pending corrections from earlier weeks.   | I had some difficulty finding resources, but after the meeting I gained more clarity.       | Let’s start coding each requirement and get the sprint requirements completed.         |
+| **Juan Salcedo**       | Supported documentation updates and participated in aligning the requirements with the team.    | We tried to leave aside doubts and improve collaboration as a group.                        | Let’s start coding each requirement and make progress on sprint deliverables.          |
+| **Alejandro Sepulveda**| Worked on refining the delivery structure and validating some requirements with the teacher.     | I initially had a different approach, but after the meeting with the teacher I was able to adjust. | Let’s start coding each requirement and ensure alignment across the sprint tasks.      |
+
+
+
