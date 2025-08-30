@@ -71,3 +71,7 @@
 
 <img width="1377" height="648" alt="image" src="https://github.com/user-attachments/assets/5af3f3df-a0c6-476d-ad44-132904e708a9" />
 
+# 7 Diagrama de base de datos 
+
+<img width="2416" height="1463" alt="image" src="https://github.com/user-attachments/assets/a2e82e21-2b4d-40ed-b77e-1545d0def74e" />
+
