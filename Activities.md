@@ -67,9 +67,10 @@
 
 <img width="1600" height="748" alt="image" src="https://github.com/user-attachments/assets/c9a621cc-599a-48b3-b40b-e094d437ed0c" />
 
-# 6 Diagrama Provisional de Componentes
+# 6 Diagrama de Componentes
 
-<img width="1377" height="648" alt="image" src="https://github.com/user-attachments/assets/5af3f3df-a0c6-476d-ad44-132904e708a9" />
+<img width="1447" height="708" alt="image" src="https://github.com/user-attachments/assets/af002a24-0eac-467b-bf1c-cdee8af24120" />
+
 
 # 7 Diagrama de base de datos 
 
