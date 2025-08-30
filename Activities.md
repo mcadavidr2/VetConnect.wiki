@@ -73,5 +73,6 @@
 
 # 7 Diagrama de base de datos 
 
-<img width="2416" height="1463" alt="image" src="https://github.com/user-attachments/assets/a2e82e21-2b4d-40ed-b77e-1545d0def74e" />
+<img width="2383" height="523" alt="vetconnect_data_model" src="https://github.com/user-attachments/assets/94c18956-b686-406c-aaf2-7ce25388ee40" />
+
 
