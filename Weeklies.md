@@ -85,3 +85,5 @@
 | **Mateo Cadavid** | Completed the **Log in module**, ensuring secure authentication and session handling. | Faced some difficulties integrating the login with the backend, but solved after adjustments. | Work on linking authentication with other features and support upcoming sprint tasks. |
 | **Juan Salcedo**  | Developed the **Logout feature** and supported testing of authentication-related requirements. | Needed clarification on session expiration rules; resolved with team input. | Collaborate on additional user-related features and documentation updates. |
 | **Alejandro Sepulveda** | Built the **Basic sign-up page UI**, ensuring alignment with the planned design. | Initial mismatch between design and implementation, fixed after syncing with the group. | Keep improving UI/UX consistency and prepare for next set of requirements. |
+
+![WhatsApp Image 2025-09-04 at 11 02 15 AM (1)](https://github.com/user-attachments/assets/1134724e-5828-4bb2-ba39-fc704c6597a9)
