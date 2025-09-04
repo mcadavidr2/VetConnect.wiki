@@ -27,14 +27,11 @@
 | FR13    |Search by location |   Must   |
 | FR14    |Map with nearby veterinarians|  Must |
 | FR15    |Professional information|   Must |
-| FR16    |Emergency button – nearby veterinarians|   Must   |
-| FR17    |Emergency button – specific veterinarian|   Must |
-| FR18    |Request a service|  Must   |
-| FR19    |Integrated chat|   Must |
-| FR20    |Rate a veterinarian|  Should|
-|FR21| Decline or accept the emergency button| Must|
-|FR22| Show favorite veterinarian on the main page| Should |
-|FR23| Disable or enable emergency service| Must |
+| FR16    |Request a service|  Must   |
+| FR17    |Integrated chat|   Must |
+| FR18    |Rate a veterinarian|  Should|
+|FR19| Show favorite veterinarian on the main page| Should |
+|FR20| Disable or enable emergency service| Must |
 
 # 4. Requirements Specification (Using template)
 |    ID   | Requirements |    Priority|
@@ -54,14 +51,11 @@
 | FR13    |THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by location.|   Must  |
 | FR14    |WHILE a client views the map THE SYSTEM SHALL DISPLAY veterinarians near the client's current location.|  Must  |
 | FR15    |WHILE a client views a veterinarian's profile THE SYSTEM SHALL DISPLAY the professional information of the veterinarian.|   Must  |
-| FR16    |AFTER a client presses the emergency button in main page THEN THE SYSTEM SHALL SEND an emergency alert TO all veterinarians near the client.|Must |
-| FR17    |AFTER a client presses the emergency button on a specific veterinarian's profile THEN THE SYSTEM SHALL SEND an emergency alert TO that specific veterinarian.|  Must   |
-| FR18    |THE SYSTEM SHALL PROVIDE a client WITH THE ABILITY TO request a veterinarian service.|  Must   |
-| FR19    |THE SYSTEM SHALL PROVIDE a client and a veterinarian WITH THE ABILITY TO communicate VIA an integrated chat AFTER a service has been requested and accepted.|   Must  |
-| FR20    |AFTER a completed service THEN THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO rate the veterinarian.|   Should  |
-|FR21|AS SOON AS the client presses the emergency button THE VetConnect system SHALL PROVIDE the veterinarian WITH THE ABILITY TO accept or decline the emergency request WITHIN 10 seconds. | Must |
-|FR22| IN CASE the “Favorite” feature IS INCLUDED THE SYSTEM SHOULD DISPLAY the client’s favorite veterinarian ON the main page WITHIN 2 seconds. | Should |
-|FR23| THE SYSTEM SHALL PROVIDE the veterinarian WITH THE ABILITY TO enable or disable the emergency service FROM their profile settings AT ANY TIME, IF AND ONLY IF they are authenticated. | Must |
+| FR16    |THE SYSTEM SHALL PROVIDE a client WITH THE ABILITY TO request a veterinarian service.|  Must   |
+| FR17    |THE SYSTEM SHALL PROVIDE a client and a veterinarian WITH THE ABILITY TO communicate VIA an integrated chat AFTER a service has been requested and accepted.|   Must  |
+| FR18    |AFTER a completed service THEN THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO rate the veterinarian.|   Should  |
+|FR19| IN CASE the “Favorite” feature IS INCLUDED THE SYSTEM SHOULD DISPLAY the client’s favorite veterinarian ON the main page WITHIN 2 seconds. | Should |
+|FR20| THE SYSTEM SHALL PROVIDE the veterinarian WITH THE ABILITY TO enable or disable the emergency service FROM their profile settings AT ANY TIME, IF AND ONLY IF they are authenticated. | Must |
 
 # 5 Diagrama De Despliegue
 
