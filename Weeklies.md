@@ -78,11 +78,17 @@
 <img width="277" height="576" alt="image" src="https://github.com/user-attachments/assets/cd9a9619-7500-4ec1-89cf-93e03dccb91a" />
 
 
-| **Name**              | **1. Work completed last week**                                                                 | **2. Issues / blockers?**                                                                 | **3. Plan this week**                                                                 |
-|------------------------|-------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
-| **Emilton Mena**       |  | |  | | **Mateo Cadavid**      |   |     |.         |
-| **Juan Salcedo**       |                        |   |
-| **Alejandro Sepulveda**|   |  |       |
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Name | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week
+-- | -- | -- | --
+Emilton Mena | Implemented the Sign-up functionality and contributed to defining the user flow for registration. | Minor issues with validation rules, solved after team discussion. | Continue coding and refining new requirements (e.g., profile management).
+Mateo Cadavid | Completed the Log in module, ensuring secure authentication and session handling. | Faced some difficulties integrating the login with the backend, but solved after adjustments. | Work on linking authentication with other features and support upcoming sprint tasks.
+Juan Salcedo | Developed the Logout feature and supported testing of authentication-related requirements. | Needed clarification on session expiration rules; resolved with team input. | Collaborate on additional user-related features and documentation updates.
+Alejandro Sepulveda | Built the Basic sign-up page UI, ensuring alignment with the planned design. | Initial mismatch between design and implementation, fixed after syncing with the group. | Keep improving UI/UX consistency and prepare for next set of requirements.
 
-
+</body></html><!--EndFragment-->
+</body>
+</html>
 
