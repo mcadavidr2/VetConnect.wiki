@@ -38,6 +38,8 @@
 
 # Weekly 4 – 13 Aug 2025
 
+<img width="277" height="576" alt="image" src="https://github.com/user-attachments/assets/cd9a9619-7500-4ec1-89cf-93e03dccb91a" />
+
 | **Name**              | **1. Work completed last week**                                                           | **2. Issues / blockers?**                                           | **3. Plan this week**                                                                 |
 |------------------------|-------------------------------------------------------------------------------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------------------|
 | **Emilton Mena**       | Worked on refining the project structure and reviewed corrections from the previous week. | Faced some time constraints due to overlapping tasks.                | Focus on completing the pending corrections and preparing content for the next review. |
@@ -75,9 +77,8 @@
 
 # Weekly 7 – 06 Jul 2025
 
-<img width="277" height="576" alt="image" src="https://github.com/user-attachments/assets/cd9a9619-7500-4ec1-89cf-93e03dccb91a" />
 
-
+![WhatsApp Image 2025-09-04 at 11 02 15 AM (1)](https://github.com/user-attachments/assets/1134724e-5828-4bb2-ba39-fc704c6597a9)
 
 | Name              | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |-------------------|-----------------------------|------------------------|-------------------|
@@ -86,4 +87,4 @@
 | **Juan Salcedo**  | Developed the **Logout feature** and supported testing of authentication-related requirements. | Needed clarification on session expiration rules; resolved with team input. | Collaborate on additional user-related features and documentation updates. |
 | **Alejandro Sepulveda** | Built the **Basic sign-up page UI**, ensuring alignment with the planned design. | Initial mismatch between design and implementation, fixed after syncing with the group. | Keep improving UI/UX consistency and prepare for next set of requirements. |
 
-![WhatsApp Image 2025-09-04 at 11 02 15 AM (1)](https://github.com/user-attachments/assets/1134724e-5828-4bb2-ba39-fc704c6597a9)
+
