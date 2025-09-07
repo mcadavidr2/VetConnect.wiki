@@ -57,16 +57,16 @@
 |FR19| IN CASE the “Favorite” feature IS INCLUDED THE SYSTEM SHOULD DISPLAY the client’s favorite veterinarian ON the main page WITHIN 2 seconds. | Should |
 |FR20| THE SYSTEM SHALL PROVIDE the veterinarian WITH THE ABILITY TO enable or disable the emergency service FROM their profile settings AT ANY TIME, IF AND ONLY IF they are authenticated. | Must |
 
-# 5 Deployment Diagram
+# 5. Deployment Diagram
 
 <img width="1600" height="748" alt="image" src="https://github.com/user-attachments/assets/c9a621cc-599a-48b3-b40b-e094d437ed0c" />
 
-# 6 Component Diagram
+# 6. Component Diagram
 
 <img width="1447" height="708" alt="image" src="https://github.com/user-attachments/assets/af002a24-0eac-467b-bf1c-cdee8af24120" />
 
 
-# 7 Data Model
+# 7. Data Model
 
 <img width="2383" height="523" alt="vetconnect_data_model" src="https://github.com/user-attachments/assets/94c18956-b686-406c-aaf2-7ce25388ee40" />
 
