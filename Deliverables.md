@@ -154,3 +154,49 @@ VetConnect is an independent cloud-based web application that connects pet owner
 
 * Retrospective: [Retrospective](https://github.com/mcadavidr2/VetConnect/wiki/Retrospectives)
 
+# Deliverable 2: Solution Design + Functionality Preview
+# 1.1 Deployment Diagram
+<img width="1600" height="748" alt="image" src="https://github.com/user-attachments/assets/22f88e92-cdec-48ff-8c52-59b8b38f0a2c" />
+Brief description.
+
+* Users on PC access the app via HTTP.
+* The Django project runs on a Linux VM (GCP).
+* OS tools: Python, pip, git.
+* Project deps from requirements.txt: Django, Pillow, matplotlib, Math.
+* Apps: vet, vetconnect.
+* DB: SQLite3.(chat,appointments y mapa).
+* External over HTTP: Bootstrap (UI).
+
+## 1.2 Component Diagram
+<img width="1447" height="708" alt="image" src="https://github.com/user-attachments/assets/109f3473-4616-45dd-bb86-612056596edc" />
+
+The component diagram represents the main modules and integrations of VetConnect. The architecture follows a client–server model with a React-based UI, a Django REST API backend, and external services.
+
+* Client UI (React + Vite):
+Provides the user interface for pet owners and veterinarians. Here, users can log in, request services, chat with a veterinarian, and view available vets.
+
+* Backend API (Django REST):
+Core of the system that manages all requests. It ensures database persistence, high-demand resilience, and communication between modules.
+
+* Auth Services:
+Handles user authentication and access management. This module directly supports login and authentication.
+
+* VET_Search:
+Manages veterinarian queries and integrates with Google Maps API to provide geolocation services. This component satisfies displaying veterinarians in the user’s area.
+
+* Notifications:
+Sends system alerts to users, covering reminders and notifications.
+
+* Request:
+Processes and tracks veterinary service requests. It connects to the Payment Gateway for online payments.
+
+* Database (PostgreSQL):
+Stores persistent data about users, veterinarians, consultations, and chat history.
+
+External APIs:
+
+* Google Maps API: provides geolocation for nearby veterinarians.
+
+* Payment Gateway: processes online payments.
+
+
