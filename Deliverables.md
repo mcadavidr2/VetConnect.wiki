@@ -199,4 +199,44 @@ External APIs:
 
 * Payment Gateway: processes online payments.
 
+### 1.3 Data Model
+<img width="2383" height="523" alt="image" src="https://github.com/user-attachments/assets/ec092eca-e248-466b-932d-722455681ed5" />
 
+Brief description.
+ER model with eight main entities:
+
+* User: id, email, password_hash, role (CLIENT, VET, ADMIN), created_at, is_active.
+
+* VetProfile: id, user_id (FK User), full_name, license_number, specialization, years_experience, clinic_address, lat, lng, is_emergency_enabled, avg_rating.
+
+* ClientProfile: id, user_id (FK User), full_name, phone, lat, lng.
+
+* Pet: id, owner_id (FK ClientProfile), name, species, breed, sex, birthdate.
+
+* ServiceRequest: id, client_id (FK ClientProfile), vet_id (FK VetProfile), pet_id (FK Pet), status (REQUESTED, ACCEPTED, ONGOING, COMPLETED, CANCELED), emergency, location_type (HOME, CLINIC), address, requested_at, scheduled_at, completed_at.
+
+* Payment: id, request_id (FK ServiceRequest), amount, currency, status (INITIATED, PAID, FAILED, REFUNDED), gateway_ref, paid_at.
+
+* Review: id, request_id (FK ServiceRequest), client_id (FK ClientProfile), vet_id (FK VetProfile), rating (1–5), comment, created_at.
+
+* Notification: id, user_id (FK User), type, payload, is_read, created_at.
+
+* ChatMessage: id, request_id (FK ServiceRequest), sender_id (FK User), body, sent_at.
+
+* Favorite: id, client_id (FK ClientProfile), vet_id (FK VetProfile), created_at.
+
+Relations:
+
+* A User may have zero or one VetProfile or ClientProfile.
+
+* A ClientProfile may own many Pets and create many ServiceRequests.
+
+* Each ServiceRequest can have associated Payments, Reviews, and many ChatMessages.
+
+* A ClientProfile may save multiple Favorites for different vets.
+
+* A User may receive multiple Notifications.
+
+# 2. Mockups
+
+# 3. Video
