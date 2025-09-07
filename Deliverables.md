@@ -168,7 +168,8 @@ Brief description.
 * External over HTTP: Bootstrap (UI).
 
 ## 1.2 Component Diagram
-<img width="1447" height="708" alt="image" src="https://github.com/user-attachments/assets/109f3473-4616-45dd-bb86-612056596edc" />
+<img width="1316" height="462" alt="image" src="https://github.com/user-attachments/assets/b0f311e8-b8db-4254-bed6-2d17238bd711" />
+
 
 The component diagram represents the main modules and integrations of VetConnect. The architecture follows a client–server model with a React-based UI, a Django REST API backend, and external services.
 
