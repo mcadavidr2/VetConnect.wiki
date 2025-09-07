@@ -170,99 +170,95 @@ Brief description.
 ## 1.2 Component Diagram
 <img width="1316" height="462" alt="image" src="https://github.com/user-attachments/assets/b0f311e8-b8db-4254-bed6-2d17238bd711" />
 
-Brief Description – VetConnect
+Perfecto 🙌. Te dejo la versión en **Markdown bien organizada, limpia y lista para Wiki**, incluyendo tu descripción más lo nuevo (diagramas, FRs y sprints):
 
-The Component Diagram represents the main modules and integrations of VetConnect. The system follows a client–server architecture, composed of a React/Vite frontend, a Django REST backend, and external service integrations.
+---
 
-Main Components
+# Brief Description – VetConnect
 
-Client UI (React + Vite)
-Provides the user interface for pet owners and veterinarians.
+The **Component Diagram** represents the main modules and integrations of **VetConnect**.
+The system follows a **client–server architecture**, composed of a **React/Vite frontend**, a **Django REST backend**, and several **external service integrations**.
 
-FR1 Log in
+---
 
-FR3 Logout
+## Main Components
 
-FR4 Basic sign-up page
+### 🌐 Client UI (React + Vite)
 
-FR13 Search by location
+Provides the user interface for **pet owners and veterinarians**.
+**Functional Requirements:**
 
-FR14 Map with nearby veterinarians
+* FR1: Log in
+* FR3: Logout
+* FR4: Basic sign-up page
+* FR13: Search by location
+* FR14: Map with nearby veterinarians
+* FR16: Request a service
+* FR17: Integrated chat
+* FR18: Rate a veterinarian
 
-FR16 Request a service
+---
 
-FR17 Integrated chat
+### ⚙️ Backend API (Django REST)
 
-FR18 Rate a veterinarian
-
-Backend API (Django REST)
 Central system that processes requests, manages business logic, and ensures persistence.
 
-Auth Services
-Handles user authentication and access control, supporting FR1 and FR3.
+* **Auth Services** → Handles user authentication and access control (FR1, FR3).
+* **VET\_Search** → Module for veterinarian queries and geolocation.
 
-VET_Search
-Module for veterinarian queries and geolocation.
+  * Integrates with **Google Maps API**.
+  * Satisfies FR13 and FR14.
+* **Notifications** → Sends system alerts and reminders to users.
+* **Request Module** → Manages and tracks veterinary service requests.
 
-Integrates with Google Maps API.
+  * Connected with **Payment Gateway** for online transactions.
+  * Covers FR16.
+* **Chat Module** → Real-time communication between pet owners and veterinarians (FR17).
+* **Profiles Management** →
 
-Satisfies FR13 and FR14.
+  * Edit user profile (FR6).
+  * Edit veterinarian profile (FR7).
 
-Notifications
-Sends system alerts and reminders to users.
+---
 
-Request Module
-Manages and tracks veterinary service requests.
+### 🗄 Database (PostgreSQL)
 
-Connected with Payment Gateway for online transactions.
+Stores persistent information, including:
 
-Covers FR16.
+* Users
+* Veterinarians
+* Consultations
+* Ratings
+* Chat logs
 
-Chat Module
-Real-time communication between pet owners and veterinarians.
+---
 
-FR17.
+## 🔌 External Integrations
 
-Profiles Management
+* **Google Maps API** → Provides geolocation and nearby veterinarian visualization.
+* **Payment Gateway** → Handles secure online payments for service requests.
 
-Edit user profile (FR6).
+---
 
-Edit veterinarian profile (FR7).
+## 📌 Sprint Functional Requirements
 
-Database (PostgreSQL)
-Stores persistent information: users, veterinarians, consultations, ratings, chat logs.
+* **Sprint 1**
 
-External Integrations
+  * FR16: Request a service
+  * FR14: Map with nearby veterinarians
+  * FR17: Integrated chat
 
-Google Maps API → Provides geolocation and nearby veterinarian visualization.
+* **Sprint 2**
 
-Payment Gateway → Handles secure online payments for service requests.
+  * FR1: Log in
+  * FR3: Logout
+  * FR4: Basic sign-up page
+  * FR6: Edit user profile
+  * FR7: Edit veterinarian profile
+  * FR13: Search by location
+  * FR18: Rate a veterinarian
 
-Sprint Functional Requirements
-
-Sprint 1:
-
-FR16 Request a service
-
-FR14 Map with nearby veterinarians
-
-FR17 Integrated chat
-
-Sprint 2:
-
-FR1 Log in
-
-FR3 Logout
-
-FR4 Basic sign-up page
-
-FR6 Edit user profile
-
-FR7 Edit veterinarian profile
-
-FR13 Search by location
-
-FR18 Rate a veterinarian
+--
 
 ### 1.3 Data Model
 <img width="2383" height="523" alt="image" src="https://github.com/user-attachments/assets/ec092eca-e248-466b-932d-722455681ed5" />
