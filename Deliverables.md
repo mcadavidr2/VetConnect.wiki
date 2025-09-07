@@ -183,7 +183,7 @@ The system follows a **client–server architecture**, composed of a **React/Vit
 
 ## Main Components
 
-### 🌐 Client UI (React + Vite)
+### Client UI (React + Vite)
 
 Provides the user interface for **pet owners and veterinarians**.
 **Functional Requirements:**
@@ -199,7 +199,7 @@ Provides the user interface for **pet owners and veterinarians**.
 
 ---
 
-### ⚙️ Backend API (Django REST)
+###  Backend API (Django REST)
 
 Central system that processes requests, manages business logic, and ensures persistence.
 
@@ -221,7 +221,7 @@ Central system that processes requests, manages business logic, and ensures pers
 
 ---
 
-### 🗄 Database (PostgreSQL)
+### Database (PostgreSQL)
 
 Stores persistent information, including:
 
@@ -233,14 +233,14 @@ Stores persistent information, including:
 
 ---
 
-## 🔌 External Integrations
+## External Integrations
 
 * **Google Maps API** → Provides geolocation and nearby veterinarian visualization.
 * **Payment Gateway** → Handles secure online payments for service requests.
 
 ---
 
-## 📌 Sprint Functional Requirements
+##  Sprint Functional Requirements
 
 * **Sprint 1**
 
