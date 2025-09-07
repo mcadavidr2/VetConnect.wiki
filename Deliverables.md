@@ -170,35 +170,99 @@ Brief description.
 ## 1.2 Component Diagram
 <img width="1316" height="462" alt="image" src="https://github.com/user-attachments/assets/b0f311e8-b8db-4254-bed6-2d17238bd711" />
 
+Brief Description – VetConnect
 
-The component diagram represents the main modules and integrations of VetConnect. The architecture follows a client–server model with a React-based UI, a Django REST API backend, and external services.
+The Component Diagram represents the main modules and integrations of VetConnect. The system follows a client–server architecture, composed of a React/Vite frontend, a Django REST backend, and external service integrations.
 
-* Client UI (React + Vite):
-Provides the user interface for pet owners and veterinarians. Here, users can log in, request services, chat with a veterinarian, and view available vets.
+Main Components
 
-* Backend API (Django REST):
-Core of the system that manages all requests. It ensures database persistence, high-demand resilience, and communication between modules.
+Client UI (React + Vite)
+Provides the user interface for pet owners and veterinarians.
 
-* Auth Services:
-Handles user authentication and access management. This module directly supports login and authentication.
+FR1 Log in
 
-* VET_Search:
-Manages veterinarian queries and integrates with Google Maps API to provide geolocation services. This component satisfies displaying veterinarians in the user’s area.
+FR3 Logout
 
-* Notifications:
-Sends system alerts to users, covering reminders and notifications.
+FR4 Basic sign-up page
 
-* Request:
-Processes and tracks veterinary service requests. It connects to the Payment Gateway for online payments.
+FR13 Search by location
 
-* Database (PostgreSQL):
-Stores persistent data about users, veterinarians, consultations, and chat history.
+FR14 Map with nearby veterinarians
 
-External APIs:
+FR16 Request a service
 
-* Google Maps API: provides geolocation for nearby veterinarians.
+FR17 Integrated chat
 
-* Payment Gateway: processes online payments.
+FR18 Rate a veterinarian
+
+Backend API (Django REST)
+Central system that processes requests, manages business logic, and ensures persistence.
+
+Auth Services
+Handles user authentication and access control, supporting FR1 and FR3.
+
+VET_Search
+Module for veterinarian queries and geolocation.
+
+Integrates with Google Maps API.
+
+Satisfies FR13 and FR14.
+
+Notifications
+Sends system alerts and reminders to users.
+
+Request Module
+Manages and tracks veterinary service requests.
+
+Connected with Payment Gateway for online transactions.
+
+Covers FR16.
+
+Chat Module
+Real-time communication between pet owners and veterinarians.
+
+FR17.
+
+Profiles Management
+
+Edit user profile (FR6).
+
+Edit veterinarian profile (FR7).
+
+Database (PostgreSQL)
+Stores persistent information: users, veterinarians, consultations, ratings, chat logs.
+
+External Integrations
+
+Google Maps API → Provides geolocation and nearby veterinarian visualization.
+
+Payment Gateway → Handles secure online payments for service requests.
+
+Sprint Functional Requirements
+
+Sprint 1:
+
+FR16 Request a service
+
+FR14 Map with nearby veterinarians
+
+FR17 Integrated chat
+
+Sprint 2:
+
+FR1 Log in
+
+FR3 Logout
+
+FR4 Basic sign-up page
+
+FR6 Edit user profile
+
+FR7 Edit veterinarian profile
+
+FR13 Search by location
+
+FR18 Rate a veterinarian
 
 ### 1.3 Data Model
 <img width="2383" height="523" alt="image" src="https://github.com/user-attachments/assets/ec092eca-e248-466b-932d-722455681ed5" />
