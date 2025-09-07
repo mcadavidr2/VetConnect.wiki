@@ -27,3 +27,23 @@ Focus: Planning and documentation for P1-Vet
 * Update weeklies and keep them consistent.
 * Begin implementing non-Must functionalities once critical issues are resolved.
 
+# 2 Retrospective — Deliverable 2 (D2)
+
+Focus: Requirements specification, diagrams, and initial backlog structuring
+
+Continue (good practices)
+
+* Short PRs and clear commit messages have improved code readability.
+* Pair reviews are helping to detect issues early.
+* The team maintained progress in documentation and backlog organization.
+
+Stop (bottlenecks)
+
+* Some tasks have been delivered late, generating delays for the rest of the team.
+* Uneven participation among members has left gaps in shared responsibilities.
+
+Start (improvements)
+
+* Distribute work more evenly so all members contribute consistently.
+* Set internal deadlines earlier than the official ones to avoid last-minute submissions.
+* Begin adding small automated tests to improve stability and confidence in future sprints.
