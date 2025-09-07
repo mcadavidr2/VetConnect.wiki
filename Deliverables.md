@@ -169,9 +169,6 @@ Brief description.
 
 ## 1.2 Component Diagram
 <img width="1316" height="462" alt="image" src="https://github.com/user-attachments/assets/b0f311e8-b8db-4254-bed6-2d17238bd711" />
-
-Perfecto 🙌. Te dejo la versión en **Markdown bien organizada, limpia y lista para Wiki**, incluyendo tu descripción más lo nuevo (diagramas, FRs y sprints):
-
 ---
 
 # Brief Description – VetConnect
