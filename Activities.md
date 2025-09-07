@@ -63,7 +63,8 @@
 
 # 6. Component Diagram
 
-<img width="1447" height="708" alt="image" src="https://github.com/user-attachments/assets/af002a24-0eac-467b-bf1c-cdee8af24120" />
+<img width="1316" height="462" alt="image" src="https://github.com/user-attachments/assets/e94ef1d3-7a5d-4564-92eb-110a442b5139" />
+
 
 
 # 7. Data Model
