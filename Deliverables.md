@@ -326,5 +326,6 @@ Relations:
 
 <img width="716" height="546" alt="image" src="https://github.com/user-attachments/assets/5d1e72e3-0128-4b32-9f85-ab3ad603d3bc" />
 
-
 # 3. Video
+
+https://youtu.be/HVlCvSXLG7w
