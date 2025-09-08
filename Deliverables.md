@@ -297,4 +297,34 @@ Relations:
 
 # 2. Mockups
 
+# Main Page
+<img width="806" height="456" alt="image" src="https://github.com/user-attachments/assets/ffc6fa2d-5f48-4d73-bade-3c9354cc85e0" />
+
+<img width="804" height="363" alt="image" src="https://github.com/user-attachments/assets/fb02afa5-e4b8-406d-b200-4d62f4332a8c" />
+
+<img width="805" height="498" alt="image" src="https://github.com/user-attachments/assets/53f6b619-cf37-4e73-ba02-215c8cc31c63" />
+
+<img width="804" height="447" alt="image" src="https://github.com/user-attachments/assets/1f4c2d89-94e1-40b4-a4c0-8437e4959174" />
+
+<img width="801" height="394" alt="image" src="https://github.com/user-attachments/assets/23763d26-8709-4bcb-971d-2429ba1c6daa" />
+
+<img width="803" height="541" alt="image" src="https://github.com/user-attachments/assets/e6fd831e-c6bd-4776-a0b5-e4f894c655ea" />
+
+<img width="802" height="351" alt="image" src="https://github.com/user-attachments/assets/c4187bf5-e536-46f9-836e-43bb41141587" />
+
+<img width="801" height="496" alt="image" src="https://github.com/user-attachments/assets/bb0e5354-e4a4-44af-a043-76f3e90d4a5c" />
+
+# Login
+
+<img width="717" height="245" alt="image" src="https://github.com/user-attachments/assets/f46731f2-d9bb-4ab4-9afd-bca37726e265" />
+
+<img width="717" height="444" alt="image" src="https://github.com/user-attachments/assets/f5ef96c6-c7ef-4b4f-bbe0-46a1f0cf648a" />
+
+# Sign Up Page
+
+<img width="717" height="244" alt="image" src="https://github.com/user-attachments/assets/714654ab-8c6f-4d5d-a2c0-84e8b5fc6a08" />
+
+<img width="716" height="546" alt="image" src="https://github.com/user-attachments/assets/5d1e72e3-0128-4b32-9f85-ab3ad603d3bc" />
+
+
 # 3. Video
