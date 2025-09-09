@@ -93,8 +93,8 @@
 | Name              | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |-------------------|-----------------------------|------------------------|-------------------|
 | **Emilton Mena**  | Completed **FR14 (Map with nearby veterinarians)** and **FR13 (Search by location)**. | Faced minor issues integrating Google Maps API, but solved after adjustments. | Continue refining the search module and start preparing notification features. |
-| **Mateo Cadavid** | Implemented **FR7 (Edit veterinarian profile)** and **FR6 (Edit user profile)**. | Some conflicts while updating profile data, resolved after syncing with backend logic. | Work on enhancing profile validations and support new sprint tasks. |
+| **Mateo Cadavid** | Implemented **FR7 (Edit veterinarian profile)** and **FR6 (Edit user profile)**, and UI tasks like the **Navbar**. | Some conflicts while updating profile data, resolved after syncing with backend logic. | Work on enhancing profile validations and support new sprint tasks. |
 | **Juan Salcedo**  | Developed **FR1 (Log in)** improvements and supported testing of authentication flow. | Encountered small issues with token expiration, fixed after configuration updates. | Focus on improving session handling and contribute to upcoming sprint features. |
-| **Alejandro Sepulveda** | Advanced with **FR4 (Basic sign-up page)**, **FR9 (Information about developers)**, and UI tasks like the **Navbar**. | Initial design mismatches, but aligned with the team’s style guide after adjustments. | Keep polishing UI/UX consistency and assist in linking frontend with backend modules. |
+| **Alejandro Sepulveda** | Advanced with **FR4 (Basic sign-up page)**, **FR9 (Information about developers)** | Initial design mismatches, but aligned with the team’s style guide after adjustments. | Keep polishing UI/UX consistency and assist in linking frontend with backend modules. |
 
 
