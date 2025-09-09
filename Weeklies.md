@@ -80,12 +80,14 @@
 
 ![WhatsApp Image 2025-09-04 at 11 02 15 AM (1)](https://github.com/user-attachments/assets/1134724e-5828-4bb2-ba39-fc704c6597a9)
 
+# Weekly 7 – 03 Ago 2025  
+
 | Name              | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |-------------------|-----------------------------|------------------------|-------------------|
-| **Emilton Mena**  | Implemented the **Sign-up functionality** and helped define the user registration flow. | Faced minor issues with validation rules, resolved after team discussion. | Continue with new requirements such as profile management. |
-| **Mateo Cadavid** | Completed the **Log in module**, ensuring secure authentication and session handling. | Had difficulties integrating the login with the backend, solved after adjustments. | Work on linking authentication with other features and support upcoming sprint tasks. |
-| **Juan Salcedo**  | Developed the **Logout feature** and supported testing of authentication-related requirements. | Needed clarification on session expiration rules; resolved after syncing with the team. | Focus on improving session handling and contribute to new sprint deliverables. |
-| **Alejandro Sepulveda** | Built the **Basic sign-up page UI**, aligned with the planned design. | Initial mismatches with design, solved after syncing with the group. | Keep improving UI/UX consistency and prepare for upcoming requirements. |
+| **Emilton Mena**  | Implemented **FR5 (Sign-up)** and helped define the user registration flow. | Faced minor issues with validation rules, resolved after team discussion. | Continue with new requirements such as profile management. |
+| **Mateo Cadavid** | Completed **FR1 (Log in)**, ensuring secure authentication and session handling. | Had difficulties integrating the login with the backend, solved after adjustments. | Work on linking authentication with other features and support upcoming sprint tasks. |
+| **Juan Salcedo**  | Developed **FR3 (Logout)** and supported testing of authentication-related requirements. | Needed clarification on session expiration rules; resolved after syncing with the team. | Focus on improving session handling and contribute to new sprint deliverables. |
+| **Alejandro Sepulveda** | Built **FR4 (Basic sign-up page)**, aligned with the planned design. | Initial mismatches with design, solved after syncing with the group. | Keep improving UI/UX consistency and prepare for upcoming requirements. |
 
 
 # Weekly 8 – 12 Ago 2025  
@@ -93,8 +95,9 @@
 | Name              | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |-------------------|-----------------------------|------------------------|-------------------|
 | **Emilton Mena**  | Completed **FR14 (Map with nearby veterinarians)** and **FR13 (Search by location)**. | Faced minor issues integrating Google Maps API, but solved after adjustments. | Continue refining the search module and start preparing notification features. |
-| **Mateo Cadavid** | Implemented **FR7 (Edit veterinarian profile)** and **FR6 (Edit user profile)**, and UI tasks like the **Navbar**. | Some conflicts while updating profile data, resolved after syncing with backend logic. | Work on enhancing profile validations and support new sprint tasks. |
-| **Juan Salcedo**  | Developed **FR1 (Log in)** improvements and supported testing of authentication flow. | Encountered small issues with token expiration, fixed after configuration updates. | Focus on improving session handling and contribute to upcoming sprint features. |
-| **Alejandro Sepulveda** | Advanced with **FR4 (Basic sign-up page)**, **FR9 (Information about developers)** | Initial design mismatches, but aligned with the team’s style guide after adjustments. | Keep polishing UI/UX consistency and assist in linking frontend with backend modules. |
+| **Mateo Cadavid** | Implemented **FR7 (Edit veterinarian profile)** and **FR6 (Edit user profile)**, also worked on the **Navbar**. | Some conflicts while updating profile data, resolved after syncing with backend logic. | Work on enhancing profile validations and support new sprint tasks. |
+| **Juan Salcedo**  | Improved **FR1 (Log in)** and supported testing of authentication flow. | Encountered issues with token expiration, fixed after configuration updates. | Focus on improving session handling and contribute to upcoming sprint features. |
+| **Alejandro Sepulveda** | Advanced with **FR4 (Basic sign-up page)**, **FR9 (Information about developers)**, and UI adjustments. | Initial design mismatches, aligned with the team’s style guide after adjustments. | Keep polishing UI/UX consistency and assist in linking frontend with backend modules. |
+
 
 
