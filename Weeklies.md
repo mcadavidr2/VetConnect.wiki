@@ -82,10 +82,10 @@
 
 | Name              | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |-------------------|-----------------------------|------------------------|-------------------|
-| **Emilton Mena**  | Implemented the **Sign-up functionality** and contributed to defining the user flow for registration. | Minor issues with validation rules, solved after team discussion. | Continue coding and refining new requirements (e.g., profile management). |
-| **Mateo Cadavid** | Completed the **Log in module**, ensuring secure authentication and session handling. | Faced some difficulties integrating the login with the backend, but solved after adjustments. | Work on linking authentication with other features and support upcoming sprint tasks. |
-| **Juan Salcedo**  | Developed the **Logout feature** and supported testing of authentication-related requirements. | Needed clarification on session expiration rules; resolved with team input. | Collaborate on additional user-related features and documentation updates. |
-| **Alejandro Sepulveda** | Built the **Basic sign-up page UI**, ensuring alignment with the planned design. | Initial mismatch between design and implementation, fixed after syncing with the group. | Keep improving UI/UX consistency and prepare for next set of requirements. |
+| **Emilton Mena**  | Implemented the **Sign-up functionality** and helped define the user registration flow. | Faced minor issues with validation rules, resolved after team discussion. | Continue with new requirements such as profile management. |
+| **Mateo Cadavid** | Completed the **Log in module**, ensuring secure authentication and session handling. | Had difficulties integrating the login with the backend, solved after adjustments. | Work on linking authentication with other features and support upcoming sprint tasks. |
+| **Juan Salcedo**  | Developed the **Logout feature** and supported testing of authentication-related requirements. | Needed clarification on session expiration rules; resolved after syncing with the team. | Focus on improving session handling and contribute to new sprint deliverables. |
+| **Alejandro Sepulveda** | Built the **Basic sign-up page UI**, aligned with the planned design. | Initial mismatches with design, solved after syncing with the group. | Keep improving UI/UX consistency and prepare for upcoming requirements. |
 
 
 # Weekly 8 – 12 Ago 2025  
