@@ -99,5 +99,18 @@
 | **Juan Salcedo**  | Improved **FR1 (Log in)** and supported testing of authentication flow. | Encountered issues with token expiration, fixed after configuration updates. | Focus on improving session handling and contribute to upcoming sprint features. |
 | **Alejandro Sepulveda** | Advanced with **FR4 (Basic sign-up page)**, **FR9 (Information about developers)**, and UI adjustments. | Initial design mismatches, aligned with the team’s style guide after adjustments. | Keep polishing UI/UX consistency and assist in linking frontend with backend modules. |
 
+<img width="755" height="1280" alt="image" src="https://github.com/user-attachments/assets/2bdba84c-f507-4c41-9ec1-a51e8e9390b7" />
+
+
+# Weekly 9 – 19 Ago 2025  
+
+| Name              | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
+|-------------------|-----------------------------|------------------------|-------------------|
+| **Emilton Mena**  | Participated in the **pitch presentation** and contributed to preparing the deliverable materials. | Faced some pressure with time management for the pitch, but the team coordinated effectively. | Support in defining tasks and responsibilities for the next sprint. |
+| **Mateo Cadavid** | Worked on the **deliverable review** and supported presenting project progress during the pitch. | Some minor adjustments required in the documentation before delivery. | Contribute to the **planning process** and refinement of upcoming sprint requirements. |
+| **Juan Salcedo**  | Helped organize and validate content for the **deliverable and pitch presentation**. | Experienced difficulties aligning some requirements in time, solved with group effort. | Assist in sprint planning and define documentation needs for next deliverables. |
+| **Alejandro Sepulveda** | Focused on **structuring and designing the pitch presentation**, ensuring visual and content alignment. | Initial discrepancies between design and content, adjusted before delivery. | Collaborate in planning and ensure UI/UX guidelines are aligned for the next sprint tasks. |
+
+
 
 
