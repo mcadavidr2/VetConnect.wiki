@@ -111,6 +111,33 @@
 | **Juan Salcedo**  | Helped organize and validate content for the **deliverable and pitch presentation**. | Experienced difficulties aligning some requirements in time, solved with group effort. | Assist in sprint planning and define documentation needs for next deliverables. |
 | **Alejandro Sepulveda** | Focused on **structuring and designing the pitch presentation**, ensuring visual and content alignment. | Initial discrepancies between design and content, adjusted before delivery. | Collaborate in planning and ensure UI/UX guidelines are aligned for the next sprint tasks. |
 
+Weekly 20 – 26 Ago 2025
+
+| Name | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
+|------|-----------------------------|-----------------------|------------------|
+| **Emilton Mena** | Completed backend integration tests for FR3 (Logout) and FR2 (Authentication error). | Some inconsistencies found when handling expired tokens. | Refactor session management and support frontend validation. |
+| **Mateo Cadavid** | Finalized FR10 (Search by name) logic and optimized query performance. | Delay in merging branches due to conflicting changes. | Start FR11 (Search by specialization) and review merge workflow. |
+| **Juan Salcedo** | Updated API and system diagrams for FR10 and FR11. | Awaiting confirmation of endpoint structure from backend. | Prepare API documentation for professional info and rating modules. |
+| **Alejandro Sepulveda** | Completed responsive UI for HeroSection and Home Front page. | Minor design inconsistencies between devices. | Improve cross-device compatibility and prepare demo layout. |
+
+Weekly 27 Ago – 2 Sep 2025
+| Name | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
+|------|-----------------------------|-----------------------|------------------|
+| **Emilton Mena** | Refined backend logic for authentication and user management. | Found some bugs in role-based access control. | Implement admin-level permissions and finalize testing. |
+| **Mateo Cadavid** | Worked on FR11 (Search by specialization) and linked to frontend. | Faced issues with API pagination. | Resolve pagination issues and begin work on FR15 (Professional info). |
+| **Juan Salcedo** | Delivered complete documentation for FR2–FR11. | Feedback pending from QA regarding test cases. | Update documentation with QA feedback and support sprint review. |
+| **Alejandro Sepulveda** | Integrated frontend search results (FR10 & FR11) into UI. | Adjustments needed for alignment and color consistency. | Apply final UI corrections and test user interactions. |
+
+Weekly 3 – 9 Sep 2025
+| Name | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
+|------|-----------------------------|-----------------------|------------------|
+| **Emilton Mena** | Completed backend fixes for roles and permissions. | Minor deployment issue during API redeploy. | Finalize deployment configuration and prepare backend report. |
+| **Mateo Cadavid** | Implemented FR15 (Professional information) and connected endpoints. | Some fields missing from frontend schema. | Sync with frontend to validate complete data model. |
+| **Juan Salcedo** | Reviewed documentation and started FR18 “Rate a veterinarian”. | Need backend approval for rating logic. | Continue documenting FR18 and prepare flow diagram. |
+| **Alejandro Sepulveda** | Polished UI for FR15 and improved HeroSection animations. | Identified slight lag in transitions. | Optimize animations and finalize prototype for stakeholder demo. |
+
+
+
 
 
 
