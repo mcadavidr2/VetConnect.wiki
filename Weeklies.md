@@ -65,7 +65,7 @@
 
 
 
-# Weekly 6 – 27 Jul 2025
+# Weekly 6 – 27 Aug 2025
 
 | **Name**              | **1. Work completed last week**                                                                 | **2. Issues / blockers?**                                                                 | **3. Plan this week**                                                                 |
 |------------------------|-------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
@@ -75,12 +75,12 @@
 | **Alejandro Sepulveda**| Worked on refining the delivery structure and validating some requirements with the teacher.     | I initially had a different approach, but after the meeting with the teacher I was able to adjust. | Let’s start coding each requirement and ensure alignment across the sprint tasks.      |
 
 
-# Weekly 7 – 06 Jul 2025
+# Weekly 7 – 06 Aug 2025
 
 
 ![WhatsApp Image 2025-09-04 at 11 02 15 AM (1)](https://github.com/user-attachments/assets/1134724e-5828-4bb2-ba39-fc704c6597a9)
 
-# Weekly 7 – 03 Ago 2025  
+# Weekly 7 – 03 Aug 2025  
 
 | Name              | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |-------------------|-----------------------------|------------------------|-------------------|
@@ -90,7 +90,7 @@
 | **Alejandro Sepulveda** | Built **FR4 (Basic sign-up page)**, aligned with the planned design. | Initial mismatches with design, solved after syncing with the group. | Keep improving UI/UX consistency and prepare for upcoming requirements. |
 
 
-# Weekly 8 – 12 Ago 2025  
+# Weekly 8 – 12 September 2025  
 
 | Name              | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |-------------------|-----------------------------|------------------------|-------------------|
@@ -102,7 +102,7 @@
 <img width="755" height="1280" alt="image" src="https://github.com/user-attachments/assets/2bdba84c-f507-4c41-9ec1-a51e8e9390b7" />
 
 
-# Weekly 9 – 19 Ago 2025  
+# Weekly 9 – 19 September 2025  
 
 | Name              | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |-------------------|-----------------------------|------------------------|-------------------|
@@ -111,7 +111,7 @@
 | **Juan Salcedo**  | Helped organize and validate content for the **deliverable and pitch presentation**. | Experienced difficulties aligning some requirements in time, solved with group effort. | Assist in sprint planning and define documentation needs for next deliverables. |
 | **Alejandro Sepulveda** | Focused on **structuring and designing the pitch presentation**, ensuring visual and content alignment. | Initial discrepancies between design and content, adjusted before delivery. | Collaborate in planning and ensure UI/UX guidelines are aligned for the next sprint tasks. |
 
-# Weekly 20 – 26 Ago 2025
+# Weekly 20 – 26 September 2025
 
 | Name | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |------|-----------------------------|-----------------------|------------------|
@@ -120,7 +120,7 @@
 | **Juan Salcedo** | Updated API and system diagrams for FR10 and FR11. | Awaiting confirmation of endpoint structure from backend. | Prepare API documentation for professional info and rating modules. |
 | **Alejandro Sepulveda** | Completed responsive UI for HeroSection and Home Front page. | Minor design inconsistencies between devices. | Improve cross-device compatibility and prepare demo layout. |
 
-# Weekly 27 Ago – 2 Sep 2025
+# Weekly 27 September – 2 October 2025
 | Name | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |------|-----------------------------|-----------------------|------------------|
 | **Emilton Mena** | Refined backend logic for authentication and user management. | Found some bugs in role-based access control. | Implement admin-level permissions and finalize testing. |
@@ -128,7 +128,7 @@
 | **Juan Salcedo** | Delivered complete documentation for FR2–FR11. | Feedback pending from QA regarding test cases. | Update documentation with QA feedback and support sprint review. |
 | **Alejandro Sepulveda** | Integrated frontend search results (FR10 & FR11) into UI. | Adjustments needed for alignment and color consistency. | Apply final UI corrections and test user interactions. |
 
-# Weekly 3 – 9 Sep 2025
+# Weekly 3 – 9 October 2025
 | Name | 1. Work completed last week | 2. Issues / blockers? | 3. Plan this week |
 |------|-----------------------------|-----------------------|------------------|
 | **Emilton Mena** | Completed backend fixes for roles and permissions. | Minor deployment issue during API redeploy. | Finalize deployment configuration and prepare backend report. |
