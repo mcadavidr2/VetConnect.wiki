@@ -59,7 +59,8 @@
 
 # 5. Deployment Diagram
 
-<img width="804" height="377" alt="image" src="https://github.com/user-attachments/assets/c3d3094f-b885-4d88-bd1c-126a7af8a40f" />
+<img width="802" height="376" alt="image" src="https://github.com/user-attachments/assets/525078b4-65b9-4a42-a2f9-e096b87a489e" />
+
 
 
 # 6. Component Diagram
