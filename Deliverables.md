@@ -264,3 +264,8 @@ Relations:
 # 3. Video
 
 https://youtu.be/HVlCvSXLG7w
+
+# Corporate Image
+
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/c7542f8e-e281-4d89-b74b-e98568bc21cf" />
+
