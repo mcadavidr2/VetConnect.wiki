@@ -65,7 +65,8 @@
 
 # 6. Component Diagram
 
-<img width="1316" height="462" alt="image" src="https://github.com/user-attachments/assets/e94ef1d3-7a5d-4564-92eb-110a442b5139" />
+<img width="662" height="507" alt="image" src="https://github.com/user-attachments/assets/8e0ba6fa-e39c-4abe-a6de-9a14b7f77b16" />
+
 
 
 
