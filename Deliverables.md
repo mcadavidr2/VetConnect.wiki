@@ -175,69 +175,11 @@ Brief description.
 
 # Brief Description – VetConnect
 
-The **Component Diagram** represents the main modules and integrations of **VetConnect**.
-The system follows a **client–server architecture**, composed of a **React/Vite frontend**, a **Django REST backend**, and several **external service integrations**.
+Brief description
 
----
-
-## Main Components
-
-### Client UI (React + Vite)
-
-Provides the user interface for **pet owners and veterinarians**.
-**Functional Requirements:**
-
-* FR1: Log in
-* FR3: Logout
-* FR4: Basic sign-up page
-* FR13: Search by location
-* FR14: Map with nearby veterinarians
-* FR16: Request a service
-* FR17: Integrated chat
-* FR18: Rate a veterinarian
-
----
-
-###  Backend API (Django REST)
-
-Central system that processes requests, manages business logic, and ensures persistence.
-
-* **Auth Services** → Handles user authentication and access control (FR1, FR3).
-* **VET\_Search** → Module for veterinarian queries and geolocation.
-
-  * Integrates with **Google Maps API**.
-  * Satisfies FR13 and FR14.
-* **Notifications** → Sends system alerts and reminders to users.
-* **Request Module** → Manages and tracks veterinary service requests.
-
-  * Connected with **Payment Gateway** for online transactions.
-  * Covers FR16.
-* **Chat Module** → Real-time communication between pet owners and veterinarians (FR17).
-* **Profiles Management** →
-
-  * Edit user profile (FR6).
-  * Edit veterinarian profile (FR7).
-
----
-
-### Database (PostgreSQL)
-
-Stores persistent information, including:
-
-* Users
-* Veterinarians
-* Consultations
-* Ratings
-* Chat logs
-
----
-
-## External Integrations
-
-* **Google Maps API** → Provides geolocation and nearby veterinarian visualization.
-* **Payment Gateway** → Handles secure online payments for service requests.
-
----
+* vet: signup, login, logout, home, about, edit_profile, chat_view, request_veterinary_service, service_success, calcular_distancia, veterinarios_cercanos, veterinarios_por_especializacion, veterinarios_list.
+* In vet, users can sign up and log in to the system, as well as log out at any time. Authenticated users can edit their profiles according to their account type — clients can manage their personal information and veterinarians can update their professional details. Clients can search for veterinarians by name, specialization, and location, and view a list of nearby professionals based on distance. The system also allows requesting veterinary services, confirming service requests, and enabling chat communication between clients and veterinarians once a service is accepted. Additional functionalities include viewing the “About” section and calculating distances between the user’s location and veterinarians.
+All pages related to user authentication, veterinarian search, service requests, and client–veterinarian interaction are handled within this module.
 
 ##  Sprint Functional Requirements
 
