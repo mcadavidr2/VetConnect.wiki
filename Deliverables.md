@@ -275,4 +275,8 @@ https://youtu.be/HVlCvSXLG7w
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/2b332894-44aa-414a-9258-bf9133615ddc" />
 
+# Video Sprint 3
+
+https://youtu.be/tAfg75u5DdE
+
 
