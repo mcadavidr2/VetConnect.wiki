@@ -64,7 +64,7 @@ The project’s structure and visual design are improving, showing greater consi
 
 Some members continue delivering tasks late, delaying the overall workflow and integration process.
 
-Uneven participation persists, forcing a few members—mainly Emilton—to handle most of the workload.
+Uneven participation persists, forcing a few members to handle most of the workload.
 
 Last-minute merges are still generating unnecessary errors and debugging time.
 
