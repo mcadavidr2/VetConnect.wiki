@@ -72,6 +72,7 @@
 
 # 7. Data Model
 
-<img width="2383" height="523" alt="vetconnect_data_model" src="https://github.com/user-attachments/assets/94c18956-b686-406c-aaf2-7ce25388ee40" />
+<img width="869" height="586" alt="image" src="https://github.com/user-attachments/assets/0d9bfa60-a600-4be4-9d29-afa8a3074fbd" />
+
 
 
