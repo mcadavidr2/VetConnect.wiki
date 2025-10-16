@@ -46,3 +46,33 @@ Focus: Requirements specification, diagrams, and initial backlog structuring
 * Distribute work more evenly so all members contribute consistently.
 * Set internal deadlines earlier than the official ones to avoid last-minute submissions.
 * Begin adding small automated tests to improve stability and confidence in future sprints.
+
+# 3 Retrospective — Deliverable 3 (D3)
+
+* Focus: Functional implementation, integration, and user interaction features
+
+# Continue (good practices)
+
+Team members who stayed active maintained clear communication and consistent progress, especially during integration and testing.
+
+Version control through GitHub has remained effective for managing collaboration and tracking changes.
+
+The project’s structure and visual design are improving, showing greater consistency across interfaces.
+
+
+# Stop (bottlenecks)
+
+Some members continue delivering tasks late, delaying the overall workflow and integration process.
+
+Uneven participation persists, forcing a few members—mainly Emilton—to handle most of the workload.
+
+Last-minute merges are still generating unnecessary errors and debugging time.
+
+
+# Start (improvements)
+
+Enforce shared accountability by assigning clearer individual responsibilities and tracking progress weekly.
+
+Establish intermediate internal deadlines before the final delivery to reduce end-of-sprint pressure.
+
+Encourage all members to participate in testing and documentation to balance contributions and improve quality.
