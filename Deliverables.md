@@ -264,39 +264,28 @@ Stores persistent information, including:
 
 
 Brief description.
-ER model with eight main entities:
 
-* User: id, email, password_hash, role (CLIENT, VET, ADMIN), created_at, is_active.
+* User: id, username, email, password.
+* Perfil: id, user_id (FK User), tipo_cuenta (usuario, veterinario), cédula, certificado (nullable), ubicación_trabajo (nullable).
+* Veterinario: id, nombre, dirección, teléfono, email, latitud, longitud, especialidad, distancia.
+* VeterinaryServiceRequest: id, cliente_id (FK Perfil), veterinario_id (FK Veterinario), servicio, fecha_cita, hora_cita, ubicación, notas, especialización, service_type.
+* Message: id, sender_id (FK Perfil), receiver_id (FK Perfil), text, timestamp.
+* Favorite: id, client_id (FK Perfil), veterinario_id (FK Veterinario).
 
-* VetProfile: id, user_id (FK User), full_name, license_number, specialization, years_experience, clinic_address, lat, lng, is_emergency_enabled, avg_rating.
 
-* ClientProfile: id, user_id (FK User), full_name, phone, lat, lng.
-
-* Pet: id, owner_id (FK ClientProfile), name, species, breed, sex, birthdate.
-
-* ServiceRequest: id, client_id (FK ClientProfile), vet_id (FK VetProfile), pet_id (FK Pet), status (REQUESTED, ACCEPTED, ONGOING, COMPLETED, CANCELED), emergency, location_type (HOME, CLINIC), address, requested_at, scheduled_at, completed_at.
-
-* Payment: id, request_id (FK ServiceRequest), amount, currency, status (INITIATED, PAID, FAILED, REFUNDED), gateway_ref, paid_at.
-
-* Review: id, request_id (FK ServiceRequest), client_id (FK ClientProfile), vet_id (FK VetProfile), rating (1–5), comment, created_at.
-
-* Notification: id, user_id (FK User), type, payload, is_read, created_at.
-
-* ChatMessage: id, request_id (FK ServiceRequest), sender_id (FK User), body, sent_at.
-
-* Favorite: id, client_id (FK ClientProfile), vet_id (FK VetProfile), created_at.
+---
 
 Relations:
 
-* A User may have zero or one VetProfile or ClientProfile.
+* A User has exactly one Perfil that defines whether they are a client or a veterinarian.
 
-* A ClientProfile may own many Pets and create many ServiceRequests.
+* A Perfil may be associated with multiple VeterinaryServiceRequests (as a client or veterinarian).
 
-* Each ServiceRequest can have associated Payments, Reviews, and many ChatMessages.
+* A Message connects two Perfiles, allowing bidirectional communication between clients and veterinarians.
 
-* A ClientProfile may save multiple Favorites for different vets.
+* A Veterinario may appear in many VeterinaryServiceRequests and can have multiple Messages and Favorites.
 
-* A User may receive multiple Notifications.
+* A Perfil of type usuario can save multiple Veterinarios as favorites for quick access.
 
 # 2. Mockups
 
