@@ -156,7 +156,8 @@ VetConnect is an independent cloud-based web application that connects pet owner
 
 # Deliverable 2: Solution Design + Functionality Preview
 # 1.1 Deployment Diagram
-<img width="1600" height="748" alt="image" src="https://github.com/user-attachments/assets/22f88e92-cdec-48ff-8c52-59b8b38f0a2c" />
+<img width="802" height="376" alt="image" src="https://github.com/user-attachments/assets/47d6c384-9f07-4d43-9603-5385c6902879" />
+
 Brief description.
 
 * Users on PC access the app via HTTP.
@@ -168,7 +169,8 @@ Brief description.
 * External over HTTP: Bootstrap (UI).
 
 ## 1.2 Component Diagram
-<img width="1316" height="462" alt="image" src="https://github.com/user-attachments/assets/b0f311e8-b8db-4254-bed6-2d17238bd711" />
+<img width="662" height="507" alt="image" src="https://github.com/user-attachments/assets/c9e3c320-b889-4262-8ef7-b61c460991cb" />
+
 
 
 # Brief Description – VetConnect
@@ -258,7 +260,8 @@ Stores persistent information, including:
 --
 
 ### 1.3 Data Model
-<img width="2383" height="523" alt="image" src="https://github.com/user-attachments/assets/ec092eca-e248-466b-932d-722455681ed5" />
+<img width="869" height="586" alt="image" src="https://github.com/user-attachments/assets/b48d507f-401e-4754-913e-e2624b1083c6" />
+
 
 Brief description.
 ER model with eight main entities:
