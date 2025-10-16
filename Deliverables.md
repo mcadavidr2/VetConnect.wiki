@@ -155,6 +155,7 @@ VetConnect is an independent cloud-based web application that connects pet owner
 * Retrospective: [Retrospective](https://github.com/mcadavidr2/VetConnect/wiki/Retrospectives)
 
 # Deliverable 2: Solution Design + Functionality Preview
+
 # 1.1 Deployment Diagram
 <img width="802" height="376" alt="image" src="https://github.com/user-attachments/assets/47d6c384-9f07-4d43-9603-5385c6902879" />
 
@@ -162,8 +163,8 @@ Brief description.
 
 * Users on PC access the app via HTTP.
 * The Django project runs on a Linux VM (GCP).
-* OS tools: Python, pip, git.
-* Project deps from requirements.txt: Django, Pillow, matplotlib, Math.
+* OS tools: Python, pip3, git.
+* Project deps from requirements.txt: Django, Pillow, matplotlib, Math, Request, Tzdata, Sqlparse, Asgiref.
 * Apps: vet, vetconnect.
 * DB: SQLite3.(chat,appointments y mapa).
 * External over HTTP: Bootstrap (UI).
