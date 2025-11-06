@@ -261,7 +261,7 @@ Relations:
 
 <img width="716" height="546" alt="image" src="https://github.com/user-attachments/assets/5d1e72e3-0128-4b32-9f85-ab3ad603d3bc" />
 
-# 3. Video
+# Video Sprint 3
 
 https://youtu.be/HVlCvSXLG7w
 
@@ -277,11 +277,11 @@ https://youtu.be/HVlCvSXLG7w
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/2b332894-44aa-414a-9258-bf9133615ddc" />
 
-### Video Sprint 3
+# Video Sprint 3
 
-https://youtu.be/tAfg75u5DdE
+https://youtu.be/X5DorK8Px58
 
-# 1.1 Deployment Diagram
+# 3.1 Deployment Diagram
 <img width="802" height="376" alt="image" src="https://github.com/user-attachments/assets/47d6c384-9f07-4d43-9603-5385c6902879" />
 
 Brief description.
@@ -294,7 +294,7 @@ Brief description.
 * DB: SQLite3.(chat,appointments y mapa).
 * External over HTTP: Bootstrap (UI).
 
-## 1.2 Component Diagram
+## 3.2 Component Diagram
 <img width="662" height="507" alt="image" src="https://github.com/user-attachments/assets/c9e3c320-b889-4262-8ef7-b61c460991cb" />
 
 
@@ -327,7 +327,7 @@ All pages related to user authentication, veterinarian search, service requests,
 
 --
 
-### 1.3 Data Model
+### 3.3 Data Model
 <img width="869" height="586" alt="image" src="https://github.com/user-attachments/assets/b48d507f-401e-4754-913e-e2624b1083c6" />
 
 
