@@ -265,7 +265,7 @@ Relations:
 
 https://youtu.be/HVlCvSXLG7w
 
-# Deliverable 3
+# 3. Deliverable 3
 
 ## Corporate Image
 
