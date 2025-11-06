@@ -265,7 +265,9 @@ Relations:
 
 https://youtu.be/HVlCvSXLG7w
 
-# Corporate Image
+# Deliverable 3
+
+## Corporate Image
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/c7542f8e-e281-4d89-b74b-e98568bc21cf" />
 
@@ -275,8 +277,82 @@ https://youtu.be/HVlCvSXLG7w
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/2b332894-44aa-414a-9258-bf9133615ddc" />
 
-# Video Sprint 3
+### Video Sprint 3
 
 https://youtu.be/tAfg75u5DdE
+
+# 1.1 Deployment Diagram
+<img width="802" height="376" alt="image" src="https://github.com/user-attachments/assets/47d6c384-9f07-4d43-9603-5385c6902879" />
+
+Brief description.
+
+* Users on PC access the app via HTTP.
+* The Django project runs on a Linux VM (GCP).
+* OS tools: Python, pip3, git.
+* Project deps from requirements.txt: Django, Pillow, matplotlib, Math, Request, Tzdata, Sqlparse, Asgiref.
+* Apps: vet, vetconnect.
+* DB: SQLite3.(chat,appointments y mapa).
+* External over HTTP: Bootstrap (UI).
+
+## 1.2 Component Diagram
+<img width="662" height="507" alt="image" src="https://github.com/user-attachments/assets/c9e3c320-b889-4262-8ef7-b61c460991cb" />
+
+
+
+# Brief Description – VetConnect
+
+Brief description
+
+* vet: signup, login, logout, home, about, edit_profile, chat_view, request_veterinary_service, service_success, calcular_distancia, veterinarios_cercanos, veterinarios_por_especializacion, veterinarios_list.
+* In vet, users can sign up and log in to the system, as well as log out at any time. Authenticated users can edit their profiles according to their account type — clients can manage their personal information and veterinarians can update their professional details. Clients can search for veterinarians by name, specialization, and location, and view a list of nearby professionals based on distance. The system also allows requesting veterinary services, confirming service requests, and enabling chat communication between clients and veterinarians once a service is accepted. Additional functionalities include viewing the “About” section and calculating distances between the user’s location and veterinarians.
+All pages related to user authentication, veterinarian search, service requests, and client–veterinarian interaction are handled within this module.
+
+##  Sprint Functional Requirements
+
+* **Sprint 1**
+
+  * FR16: Request a service
+  * FR14: Map with nearby veterinarians
+  * FR17: Integrated chat
+
+* **Sprint 2**
+
+  * FR1: Log in
+  * FR3: Logout
+  * FR4: Basic sign-up page
+  * FR6: Edit user profile
+  * FR7: Edit veterinarian profile
+  * FR13: Search by location
+  * FR18: Rate a veterinarian
+
+--
+
+### 1.3 Data Model
+<img width="869" height="586" alt="image" src="https://github.com/user-attachments/assets/b48d507f-401e-4754-913e-e2624b1083c6" />
+
+
+Brief description.
+
+* User: id, username, email, password.
+* Perfil: id, user_id (FK User), tipo_cuenta (usuario, veterinario), cédula, certificado (nullable), ubicación_trabajo (nullable).
+* Veterinario: id, nombre, dirección, teléfono, email, latitud, longitud, especialidad, distancia.
+* VeterinaryServiceRequest: id, cliente_id (FK Perfil), veterinario_id (FK Veterinario), servicio, fecha_cita, hora_cita, ubicación, notas, especialización, service_type.
+* Message: id, sender_id (FK Perfil), receiver_id (FK Perfil), text, timestamp.
+* Favorite: id, client_id (FK Perfil), veterinario_id (FK Veterinario).
+
+
+---
+
+Relations:
+
+* A User has exactly one Perfil that defines whether they are a client or a veterinarian.
+
+* A Perfil may be associated with multiple VeterinaryServiceRequests (as a client or veterinarian).
+
+* A Message connects two Perfiles, allowing bidirectional communication between clients and veterinarians.
+
+* A Veterinario may appear in many VeterinaryServiceRequests and can have multiple Messages and Favorites.
+
+* A Perfil of type usuario can save multiple Veterinarios as favorites for quick access.
 
 
