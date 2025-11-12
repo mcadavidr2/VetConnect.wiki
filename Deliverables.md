@@ -360,4 +360,7 @@ Relations:
 ## 1. Project requirements
 
 |Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
+|-----------------------|-------------------------|----------------------|--------|
+|                       |                         |                      |        |
+
 
