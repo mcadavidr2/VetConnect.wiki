@@ -363,4 +363,17 @@ Relations:
 |-----------------------|-------------------------|----------------------|--------|
 |                       |                         |                      |        |
 
+# 2. System designç
 
+## 2.1. Deployment View
+
+### 2.2. Implementation View 
+
+#### 2.3. Data Model
+
+# 3. Usability analysis
+
+|Comment/Observation    | Possible improvement action | Improvement implementation (Yes / No) | 
+|-----------------------|-----------------------------|---------------------------------------|
+|                       |                             |                                       |     
+  
