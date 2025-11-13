@@ -76,3 +76,33 @@ Focus: Requirements specification, diagrams, and initial backlog structuring
 * Establish intermediate internal deadlines before the final delivery to reduce end-of-sprint pressure.
 
 * Encourage all members to participate in testing and documentation to balance contributions and improve quality.
+
+# Retrospective — Deliverable 4 (D4)
+
+Focus: Functional implementation, login integration, and data model refinement
+
+# Continue (good practices)
+
+* The team maintained clear communication in code reviews and version control.
+
+* Emilton continued contributing consistently and delivering high-quality work on time.
+
+* The project structure and documentation improved in clarity and organization.
+
+# Stop (bottlenecks)
+
+* Some team members, have repeatedly failed to deliver assigned tasks on time or with the expected quality, creating delays for the rest of the team.
+
+* Uneven distribution of work persists, which puts extra pressure on the members who are consistently contributing.
+
+* Last-minute changes without prior communication have generated unnecessary confusion and rework.
+
+# Start (improvements)
+
+* Set clear internal deadlines for each deliverable and enforce accountability for missed tasks.
+
+* Require each member to regularly push progress to the repository to ensure transparency.
+
+* Encourage earlier coordination between backend and frontend tasks to avoid integration issues.
+
+* Continue fostering collaboration between members who demonstrate responsibility and initiative.
