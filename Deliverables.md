@@ -400,6 +400,9 @@ Brief description.
 
 ### 2.2. Implementation View 
 
+<img width="710" height="509" alt="image" src="https://github.com/user-attachments/assets/5d43fa6d-e3f2-406f-9899-32376147c4c9" />
+
+
 #### 2.3. Data Model
 
 # 3. Usability analysis
