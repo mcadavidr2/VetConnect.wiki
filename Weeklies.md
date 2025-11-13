@@ -149,6 +149,58 @@ Juan Salcedo | Organized functional documentation. | Requirements not fully alig
 Alejandro Sepúlveda | Initial UI and landing page prototype. | No backend connection yet. | Design form flows for veterinarians.
 
 
+<h1><strong> Week of October 17–23, 2025</strong></h1>
+
+| Name | 1. Work completed | 2. Issues / blockers | 3. Next week plan |
+|--------|------------------|----------------------|--------------------|
+| **Emilton Mena** | Progress on roles, permissions, and validations. | Errors when consuming certain endpoints. | Fine-tune permissions and prepare test cycle. |
+| **Mateo Cadavid** | Partial implementation of FR15. | Missing or inconsistent model fields. | Complete FR15 implementation. |
+| **Juan Salcedo** | Initial documentation for FR18. | Backend logic needed confirmation. | Map the full rating workflow. |
+| **Alejandro Sepúlveda** | Dashboard updates and first animation tests. | UI performance issues. | Optimize animations and hero transitions. |
+
+<h1><strong> Week of October 24–30, 2025</strong></h1>
+
+| Name | 1. Work completed | 2. Issues / blockers | 3. Next week plan |
+|--------|------------------|----------------------|--------------------|
+| **Emilton Mena** | Backend fixes for roles and endpoint validation. | Deployment pipeline issues. | Fix pipeline and document deployment process. |
+| **Mateo Cadavid** | Implemented FR15 (Professional Info) structure. | Still missing certain validations. | Refine FR15 and align fields with frontend. |
+| **Juan Salcedo** | Advanced FR18 and defined rating criteria. | Pending backend confirmation. | Complete FR18 flow. |
+| **Alejandro Sepúlveda** | Improved UI for FR15 and animations. | Lag in transitions. | Improve performance and refine UI. |
+
+<h1><strong> Week of October 31 – November 6, 2025</strong></h1>
+
+
+| Name | 1. Work completed | 2. Issues / blockers | 3. Next week plan |
+|--------|------------------|----------------------|--------------------|
+| **Emilton Mena** | Backend fixes + permission tests completed. | Small redeploy bug. | Finalize deployment configuration. |
+| **Mateo Cadavid** | FR15 fully connected to backend. | Frontend schema mismatches. | Sync full data model with UI. |
+| **Juan Salcedo** | Reviewed FR18 documentation. | Needed backend approval for logic. | Prepare full flow diagram. |
+| **Alejandro Sepúlveda** | UI and animation improvements. | Slight delay in transitions. | Optimize animations for demo. |
+
+
+<h1><strong> Week of November 7–9, 2025</strong></h1>
+
+| Name | 1. Work completed | 2. Issues / blockers | 3. Next week plan |
+|--------|------------------|----------------------|--------------------|
+| **Emilton Mena** | Completed backend fixes for roles and permissions. | Minor deployment issue during API redeploy. | Finalize deployment configuration and backend report. |
+| **Mateo Cadavid** | Implemented FR15 and connected all endpoints. | Missing fields in frontend schema. | Validate final data model with frontend. |
+| **Juan Salcedo** | Reviewed documentation and started FR18. | Needed backend logic approval. | Continue documenting FR18 and prepare flow diagram. |
+| **Alejandro Sepúlveda** | Polished UI and improved HeroSection animations. | Slight lag in transitions. | Finalize prototype for stakeholder demo. |
+
+
+<h1><strong> Week of November 10–17, 2025</strong></h1>
+
+| Name | 1. Work completed | 2. Issues / blockers | 3. Next week plan |
+|--------|------------------|----------------------|--------------------|
+| **Emilton Mena** | Fixed remaining permission/role bugs, improved validation, and successfully redeployed backend. System is stable. | Minor logging/monitoring adjustments needed. | Prepare deployment documentation and backend technical report. |
+| **Mateo Cadavid** | Completed and polished FR15, updated data model, added validations, and passed E2E tests with frontend. | No major blockers. | Prepare FR15 report and presentation. |
+| **Juan Salcedo** | Finished FR18, validated full logic, completed documentation. | Waiting for final team review. | Integrate FR18 into global flow and prepare demo. |
+| **Alejandro Sepúlveda** | Adjusted screens, optimized animations, synced UI with updated endpoints. | Some screens require alignment with new model. | Final UI–backend integration and demo prep. |
+
+
+
+
+
 
 
 
