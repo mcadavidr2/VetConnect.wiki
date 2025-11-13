@@ -402,6 +402,11 @@ Brief description.
 
 <img width="710" height="509" alt="image" src="https://github.com/user-attachments/assets/5d43fa6d-e3f2-406f-9899-32376147c4c9" />
 
+Brief description
+
+vet: signup, login, logout_view, home, about, edit_profile, chat_view, request_veterinary_service, service_success, calcular_distancia, veterinarios_cercanos, veterinarios_por_especializacion, veterinarios_list, mis_favoritos, toggle_favorites.
+In vet, users can register, authenticate, and securely log out from their sessions. Authenticated users are able to edit their profiles depending on their account type — clients can update their personal information, while veterinarians can modify their professional data and availability. Clients can search for veterinarians by name, specialization, and proximity, view nearby professionals based on calculated distance, and request veterinary services directly through the platform. After a service request is accepted, a chat interface enables real-time communication between the client and the veterinarian.
+Additional functionalities include marking veterinarians as favorites for quick access, managing the favorites list, and viewing general information about the platform through the About section. All operations related to authentication, veterinarian discovery, profile management, and client–veterinarian interactions are centralized in this module.
 
 #### 2.3. Data Model
 
