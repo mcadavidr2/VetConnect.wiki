@@ -462,4 +462,5 @@ Relations
 |-----------------------|-----------------------------|---------------------------------------|
 | el darle al usuario la opcion de aumentar el rango es algo que meha ayudado mucho en el aspecto de mascotas porque uno siempre quiere buscar la mejor opcion y siempre va a querer lo mejor para la mascota de uno                      |añadir un contacto directo a whatsApp, hacer normalizacion de strings en la arra de busqueda, opcion de aumento de rango de busqueda|    No                  |   
 kevinestebanquicenocardenas@gmail.com  
-  
+|esta muy bonita, organizada y que se ve como se veria un consultorio medico real   | tener mas detalles del doctor por ejemplo de cual escuela se graduo o como un about de los medicos   | No | 
+ssleona1@eafit.edu.co
