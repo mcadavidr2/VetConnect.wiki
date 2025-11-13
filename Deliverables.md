@@ -361,9 +361,28 @@ Relations:
 
 |Requirement identifier | Requirement Description | Developed (Yes / No) | Sprint |
 |-----------------------|-------------------------|----------------------|--------|
-|                       |                         |                      |        |
+|   FR1  |          THE THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO log in USING valid credentials WITHIN 5 seconds.|                      |        |
+|   FR2  |IF the client enters incorrect credentials during login THEN THE SYSTEM SHALL DISPLAY an authentication error message WITHIN 2 seconds.                         |                      |        |
+|   FR3  |   THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO log out of their session AT ANY TIME.                      |                      |        |
+|   FR4  |       THE SYSTEM SHALL PROVIDE a basic sign-up page TO a new user.                  |                      |        |
+|   FR5  |    THE SYSTEM COULD PROVIDE the client WITH THE ABILITY TO change the langauge of the system                     |                      |        |
+|   FR6  |  THE SYSTEM SHALL PROVIDE an authenticated user WITH THE ABILITY TO edit their user profile.                       |                      |        |
+|   FR7  |    THE SYSTEM SHALL PROVIDE the veterinarian WITH THE ABILITY TO edit their professional profile AT ANY TIME.                     |                      |        |
+|   FR8  |     THE SYSTEM SHOULD PROVIDE the client WITH THE ABILITY TO mark a veterinarian as a favourite for quick access.                    |                      |        |
+|   FR9  |       THE SYSTEM COULD DISPLAY information about the app developers.                  |                      |        |
+|   FR10  |      THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by name.                   |                      |        |
+|   FR11  |      THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by specialization.                   |                      |        |
+|   FR12  |     THE SYSTEM SHOULD PROVIDE the client WITH THE ABILITY TO search for a veterinarian by years of experience.                    |                      |        |
+|   FR13  |     THE SYSTEM SHALL PROVIDE the client WITH THE ABILITY TO search for a veterinarian by location.                    |                      |        |
+|   FR14  |        WHILE a client views the map THE SYSTEM SHALL DISPLAY veterinarians near the client's current location.                 |                      |        |
+|   FR15  |       WHILE a client views a veterinarian's profile THE SYSTEM SHALL DISPLAY the professional information of the veterinarian.                  |                      |        |
+|   FR16  |           THE SYSTEM SHALL PROVIDE a client WITH THE ABILITY TO request a veterinarian service.              |                      |        |
+|   FR17  |          THE SYSTEM SHALL PROVIDE a client and a veterinarian WITH THE ABILITY TO communicate VIA an integrated chat AFTER a service has been requested and accepted.               |                      |        |
+|   FR18  |    AFTER a completed service THEN THE SYSTEM SHOULD PROVIDE the client WITH THE ABILITY TO rate the veterinarian.                     |                      |        |
+|   FR19  |     IN CASE the “Favorite” feature IS INCLUDED THE SYSTEM SHOULD DISPLAY the client’s favorite veterinarian ON the main page WITHIN 2 seconds.                    |                      |        |
+|   FR20  |      THE SYSTEM SHALL PROVIDE the veterinarian WITH THE ABILITY TO enable or disable the emergency service FROM their profile settings AT ANY TIME, IF AND ONLY IF they are authenticated.                   |                      |        |
 
-# 2. System designç
+# 2. System design
 
 ## 2.1. Deployment View
 
