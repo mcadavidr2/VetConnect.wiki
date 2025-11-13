@@ -138,6 +138,20 @@
 
 
 
+<hr>
+<h1><strong> Week of October 10–16, 2025</strong></h1>
+
+Name | 1. Work completed | 2. Issues / blockers | 3. Next week plan
+-- | -- | -- | --
+Emilton Mena | Initial backend setup, role/permission structure. | API Gateway configuration issues. | Advance authentication and initial testing.
+Mateo Cadavid | Base endpoints and modular backend structure created. | Missing dependencies. | Start implementing FR15 (Professional Information).
+Juan Salcedo | Organized functional documentation. | Requirements not fully aligned yet. | Begin drafting FR18.
+Alejandro Sepúlveda | Initial UI and landing page prototype. | No backend connection yet. | Design form flows for veterinarians.
+
+
+
+
+
 
 
 
