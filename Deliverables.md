@@ -464,3 +464,7 @@ Relations
 kevinestebanquicenocardenas@gmail.com  
 |esta muy bonita, organizada y que se ve como se veria un consultorio medico real   | tener mas detalles del doctor por ejemplo de cual escuela se graduo o como un about de los medicos   | No | 
 ssleona1@eafit.edu.co
+
+# 4. Video 
+
+https://youtu.be/3_Nk_KgHafI
