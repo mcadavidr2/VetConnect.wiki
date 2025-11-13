@@ -410,6 +410,52 @@ Additional functionalities include marking veterinarians as favorites for quick 
 
 #### 2.3. Data Model
 
+<img width="892" height="591" alt="image" src="https://github.com/user-attachments/assets/b9372450-0dce-4e9f-ac8b-56f534e5b5b2" />
+
+Brief Description
+
+User:
+id, username, email, password.
+Represents the system’s registered users. Each user can have only one profile that determines whether they are a client or a veterinarian.
+
+Perfil:
+id, user_id (FK User), tipo_cuenta (usuario, veterinario), cédula, certificado (nullable), ubicacion_trabajo (nullable), emergency_button (nullable).
+Defines the personal or professional information of each user. Veterinarians can activate the emergency button to make themselves available for urgent services.
+
+Veterinario:
+id, nombre, dirección, teléfono, email, latitud, longitud, especialidad, distancia.
+Stores the details of veterinarians, including their contact information, location, and specialization, allowing clients to search and filter nearby professionals.
+
+VeterinaryServiceRequest:
+id, cliente_id (FK Perfil), veterinario_id (FK Veterinario), servicio, fecha_cita, hora_cita, ubicacion, notas, especialización, service_type.
+Represents a service request from a client to a veterinarian, including the service type, location, and appointment details.
+
+Message:
+id, sender_id (FK Perfil), receiver_id (FK Perfil), text, timestamp.
+Enables communication between clients and veterinarians through a chat system linked to each service request.
+
+Favorite:
+id, client_id (FK Perfil), veterinario_id (FK Veterinario).
+Allows clients to save veterinarians as favorites for faster access and future service requests.
+
+Review:
+id, client_id (FK Perfil), veterinario_id (FK Veterinario), rating (1–5), comment.
+Stores client feedback and ratings after completing a service, helping evaluate veterinarians’ performance.
+
+Relations
+
+* A User has exactly one Perfil that defines their role (client or veterinarian).
+
+* A Perfil may have multiple VeterinaryServiceRequests, Messages, and Reviews.
+
+* A Message connects two Perfiles, enabling bidirectional communication.
+
+* A Veterinario can appear in multiple VeterinaryServiceRequests, Messages, Favorites, and Reviews.
+
+* A Perfil of type usuario can mark several Veterinarios as favorites for quick access.
+
+* A Review is linked to one Perfil (client) and one Veterinario, representing client feedback on completed services.
+
 # 3. Usability analysis
 
 |Comment/Observation    | Possible improvement action | Improvement implementation (Yes / No) | 
