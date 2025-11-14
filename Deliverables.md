@@ -400,7 +400,8 @@ Brief description.
 
 ### 2.2. Implementation View 
 
-<img width="710" height="509" alt="image" src="https://github.com/user-attachments/assets/5d43fa6d-e3f2-406f-9899-32376147c4c9" />
+<img width="710" height="580" alt="image" src="https://github.com/user-attachments/assets/48815628-7971-4f8b-9518-b8bf04bcd9af" />
+
 
 Brief description
 
