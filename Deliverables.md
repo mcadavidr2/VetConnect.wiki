@@ -386,7 +386,7 @@ Relations:
 
 ## 2.1. Deployment View
 
-<img width="802" height="376" alt="image" src="https://github.com/user-attachments/assets/47d6c384-9f07-4d43-9603-5385c6902879" />
+<img width="2658" height="1309" alt="diagrama 1" src="https://github.com/user-attachments/assets/9c438cc0-7d9f-4bed-8a42-67c323a4edca" />
 
 Brief description.
 
