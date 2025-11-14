@@ -391,7 +391,7 @@ Relations:
 Brief description.
 
 * Users on PC access the app via HTTP.
-* The Django project runs on a Linux VM (GCP).
+* The Django project runs on a Linux VM (AWS).
 * OS tools: Python, pip3, git.
 * Project deps from requirements.txt: Django, Pillow, matplotlib, Math, Request, Tzdata, Sqlparse, Asgiref.
 * Apps: vet, vetconnect.
