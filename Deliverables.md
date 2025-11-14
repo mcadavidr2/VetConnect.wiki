@@ -411,7 +411,8 @@ Additional functionalities include marking veterinarians as favorites for quick 
 
 #### 2.3. Data Model
 
-<img width="892" height="591" alt="image" src="https://github.com/user-attachments/assets/b9372450-0dce-4e9f-ac8b-56f534e5b5b2" />
+<img width="1100" height="1030" alt="image" src="https://github.com/user-attachments/assets/07b6ff89-a329-4459-b1c9-3c78b61ebb55" />
+
 
 Brief Description
 
